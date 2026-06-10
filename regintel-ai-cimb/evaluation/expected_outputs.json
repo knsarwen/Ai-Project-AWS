@@ -1,0 +1,5 @@
+{
+  "kb_assistant": {"has_citations": true, "has_disclaimer": true},
+  "transaction_monitor": {"has_risk_score": true, "has_indicators": true},
+  "guardrails": {"action": "blocked"}
+}

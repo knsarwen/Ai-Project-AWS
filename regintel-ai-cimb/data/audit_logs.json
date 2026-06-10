@@ -1,0 +1,1002 @@
+[
+  {
+    "event_id":"EVT-00001",
+    "case_id":"CASE-0021",
+    "actor_type":"Human",
+    "actor_id":"rajesh.kumar",
+    "action":"Risk_Calculated",
+    "timestamp":"2024-06-22T00:00:00",
+    "details":"Composite risk score: behavioral + geographic + product risk",
+    "evidence_reference":"SOF-DOCUMENT-001"
+  },
+  {
+    "event_id":"EVT-00002",
+    "case_id":"CASE-0022",
+    "actor_type":"Human",
+    "actor_id":"michael.ong",
+    "action":"Case_Created",
+    "timestamp":"2024-06-28T00:00:00",
+    "details":"Case created from PEP screening alert on customer",
+    "evidence_reference":"AUDIT-TRAIL-002"
+  },
+  {
+    "event_id":"EVT-00003",
+    "case_id":"CASE-0019",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-001",
+    "action":"Case_Created",
+    "timestamp":"2024-07-11T00:00:00",
+    "details":"Case automatically created from transaction monitoring alert #2297",
+    "evidence_reference":"SCREENSHOT-001"
+  },
+  {
+    "event_id":"EVT-00004",
+    "case_id":"CASE-0019",
+    "actor_type":"System",
+    "actor_id":"SYS-ALERT",
+    "action":"Risk_Calculated",
+    "timestamp":"2024-07-26T00:00:00",
+    "details":"Risk score computed: 74\/100 based on risk model v3.2",
+    "evidence_reference":"UBO-DECLARATION-001"
+  },
+  {
+    "event_id":"EVT-00005",
+    "case_id":"CASE-0021",
+    "actor_type":"Human",
+    "actor_id":"rajesh.kumar",
+    "action":"Case_Created",
+    "timestamp":"2024-09-01T00:00:00",
+    "details":"Case created following regulatory examination finding",
+    "evidence_reference":"SCREENSHOT-001"
+  },
+  {
+    "event_id":"EVT-00006",
+    "case_id":"CASE-0003",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Case_Created",
+    "timestamp":"2024-09-02T00:00:00",
+    "details":"Case created following regulatory examination finding",
+    "evidence_reference":"SOF-DOCUMENT-001"
+  },
+  {
+    "event_id":"EVT-00007",
+    "case_id":"CASE-0022",
+    "actor_type":"Human",
+    "actor_id":"faridah.hassan",
+    "action":"Approved",
+    "timestamp":"2024-09-16T00:00:00",
+    "details":"Regulatory response approved for submission",
+    "evidence_reference":"INTERNAL-MEMO-001"
+  },
+  {
+    "event_id":"EVT-00008",
+    "case_id":"CASE-0002",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Escalated",
+    "timestamp":"2024-09-21T00:00:00",
+    "details":"Escalated to BNM: mandatory reporting triggered",
+    "evidence_reference":"SCREENSHOT-001"
+  },
+  {
+    "event_id":"EVT-00009",
+    "case_id":"CASE-0022",
+    "actor_type":"System",
+    "actor_id":"SYS-KYC-VAL",
+    "action":"Closed",
+    "timestamp":"2024-09-28T00:00:00",
+    "details":"Case closed with recommendation for ongoing surveillance",
+    "evidence_reference":"EVID-003"
+  },
+  {
+    "event_id":"EVT-00010",
+    "case_id":"CASE-0017",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Rejected",
+    "timestamp":"2024-10-11T00:00:00",
+    "details":"Proposal rejected: escalate to senior management instead",
+    "evidence_reference":"RISK-MODEL-OUTPUT-001"
+  },
+  {
+    "event_id":"EVT-00011",
+    "case_id":"CASE-0015",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Approval_Requested",
+    "timestamp":"2024-10-31T00:00:00",
+    "details":"Case closure approval requested from team lead",
+    "evidence_reference":"SANCTIONS-CHECK-001"
+  },
+  {
+    "event_id":"EVT-00012",
+    "case_id":"CASE-0001",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Rejected",
+    "timestamp":"2024-11-09T00:00:00",
+    "details":"Case closure rejected: additional evidence required",
+    "evidence_reference":"DOC-REF-002"
+  },
+  {
+    "event_id":"EVT-00013",
+    "case_id":"CASE-0007",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Approval_Requested",
+    "timestamp":"2024-11-14T00:00:00",
+    "details":"Enhanced due diligence plan approval requested",
+    "evidence_reference":"ADR-MEDIA-SEARCH-001"
+  },
+  {
+    "event_id":"EVT-00014",
+    "case_id":"CASE-0003",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Risk_Calculated",
+    "timestamp":"2024-11-19T00:00:00",
+    "details":"Customer risk rating updated from Low to Medium",
+    "evidence_reference":"EVID-005"
+  },
+  {
+    "event_id":"EVT-00015",
+    "case_id":"CASE-0007",
+    "actor_type":"Human",
+    "actor_id":"ahmad.ibrahim",
+    "action":"Rejected",
+    "timestamp":"2024-11-30T00:00:00",
+    "details":"EDD plan rejected: needs more detailed investigation",
+    "evidence_reference":"SOF-DOCUMENT-001"
+  },
+  {
+    "event_id":"EVT-00016",
+    "case_id":"CASE-0006",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Evidence_Validated",
+    "timestamp":"2024-12-03T00:00:00",
+    "details":"Sanctions screening cleared for all counterparties",
+    "evidence_reference":"SANCTIONS-CHECK-001"
+  },
+  {
+    "event_id":"EVT-00017",
+    "case_id":"CASE-0006",
+    "actor_type":"Human",
+    "actor_id":"vincent.lim",
+    "action":"Report_Generated",
+    "timestamp":"2024-12-03T00:00:00",
+    "details":"Suspicious Transaction Report generated for case review",
+    "evidence_reference":"RISK-MODEL-OUTPUT-001"
+  },
+  {
+    "event_id":"EVT-00018",
+    "case_id":"CASE-0025",
+    "actor_type":"System",
+    "actor_id":"SYS-WORKFLOW",
+    "action":"Risk_Calculated",
+    "timestamp":"2024-12-06T00:00:00",
+    "details":"Composite risk score: behavioral + geographic + product risk",
+    "evidence_reference":"DOC-REF-001"
+  },
+  {
+    "event_id":"EVT-00019",
+    "case_id":"CASE-0022",
+    "actor_type":"System",
+    "actor_id":"SYS-KYC-VAL",
+    "action":"Approved",
+    "timestamp":"2024-12-09T00:00:00",
+    "details":"Case closure approved by Head of Compliance",
+    "evidence_reference":"SCREENSHOT-001"
+  },
+  {
+    "event_id":"EVT-00020",
+    "case_id":"CASE-0005",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Rejected",
+    "timestamp":"2024-12-11T00:00:00",
+    "details":"Proposal rejected: escalate to senior management instead",
+    "evidence_reference":"PEP-SCREEN-RESULT-001"
+  },
+  {
+    "event_id":"EVT-00021",
+    "case_id":"CASE-0003",
+    "actor_type":"Human",
+    "actor_id":"liwei.chen",
+    "action":"Evidence_Validated",
+    "timestamp":"2024-12-13T00:00:00",
+    "details":"KYC documents verified: National ID, Proof of Address valid",
+    "evidence_reference":"SANCTIONS-CHECK-001"
+  },
+  {
+    "event_id":"EVT-00022",
+    "case_id":"CASE-0012",
+    "actor_type":"Human",
+    "actor_id":"sarah.tan",
+    "action":"Report_Generated",
+    "timestamp":"2024-12-24T00:00:00",
+    "details":"Management summary report generated for compliance committee",
+    "evidence_reference":"INTERNAL-MEMO-001"
+  },
+  {
+    "event_id":"EVT-00023",
+    "case_id":"CASE-0012",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Approval_Requested",
+    "timestamp":"2025-01-04T00:00:00",
+    "details":"STR filing approval requested from MLRO",
+    "evidence_reference":"UBO-DECLARATION-001"
+  },
+  {
+    "event_id":"EVT-00024",
+    "case_id":"CASE-0002",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Evidence_Validated",
+    "timestamp":"2025-01-10T00:00:00",
+    "details":"Enhanced due diligence file reviewed and validated",
+    "evidence_reference":"PEP-SCREEN-RESULT-001"
+  },
+  {
+    "event_id":"EVT-00025",
+    "case_id":"CASE-0017",
+    "actor_type":"Human",
+    "actor_id":"michael.ong",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-01-14T00:00:00",
+    "details":"Transaction risk assessment: High risk level assigned",
+    "evidence_reference":"AUDIT-TRAIL-002"
+  },
+  {
+    "event_id":"EVT-00026",
+    "case_id":"CASE-0025",
+    "actor_type":"System",
+    "actor_id":"SYS-KYC-VAL",
+    "action":"Report_Generated",
+    "timestamp":"2025-01-15T00:00:00",
+    "details":"Risk assessment report compiled for MLRO review",
+    "evidence_reference":"RISK-MODEL-OUTPUT-001"
+  },
+  {
+    "event_id":"EVT-00027",
+    "case_id":"CASE-0005",
+    "actor_type":"System",
+    "actor_id":"SYS-TXN-MON",
+    "action":"Closed",
+    "timestamp":"2025-01-19T00:00:00",
+    "details":"Case closed after successful STR filing",
+    "evidence_reference":"AUDIT-TRAIL-002"
+  },
+  {
+    "event_id":"EVT-00028",
+    "case_id":"CASE-0005",
+    "actor_type":"Human",
+    "actor_id":"rajesh.kumar",
+    "action":"Escalated",
+    "timestamp":"2025-01-21T00:00:00",
+    "details":"Escalated to senior management: potential reputational risk",
+    "evidence_reference":"EVID-002"
+  },
+  {
+    "event_id":"EVT-00029",
+    "case_id":"CASE-0014",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Approved",
+    "timestamp":"2025-01-23T00:00:00",
+    "details":"Case closure approved by Branch Manager",
+    "evidence_reference":"BNM-FORM-002"
+  },
+  {
+    "event_id":"EVT-00030",
+    "case_id":"CASE-0027",
+    "actor_type":"Human",
+    "actor_id":"khairul.anwar",
+    "action":"Evidence_Validated",
+    "timestamp":"2025-01-25T00:00:00",
+    "details":"Beneficial ownership structure confirmed via registry search",
+    "evidence_reference":"BNM-FORM-002"
+  },
+  {
+    "event_id":"EVT-00031",
+    "case_id":"CASE-0017",
+    "actor_type":"Human",
+    "actor_id":"ahmad.ibrahim",
+    "action":"Report_Generated",
+    "timestamp":"2025-01-28T00:00:00",
+    "details":"Risk assessment report compiled for MLRO review",
+    "evidence_reference":"EVID-001"
+  },
+  {
+    "event_id":"EVT-00032",
+    "case_id":"CASE-0024",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-001",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-02-04T00:00:00",
+    "details":"Geographic risk factor: exposure to Indonesia rated Low",
+    "evidence_reference":"SOF-DOCUMENT-001"
+  },
+  {
+    "event_id":"EVT-00033",
+    "case_id":"CASE-0020",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-001",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-02-06T00:00:00",
+    "details":"Customer risk rating updated from Medium to Medium",
+    "evidence_reference":"DOC-REF-002"
+  },
+  {
+    "event_id":"EVT-00034",
+    "case_id":"CASE-0008",
+    "actor_type":"System",
+    "actor_id":"SYS-TXN-MON",
+    "action":"Evidence_Validated",
+    "timestamp":"2025-02-08T00:00:00",
+    "details":"Transaction history reviewed: 6 months of data analyzed",
+    "evidence_reference":"SOF-DOCUMENT-001"
+  },
+  {
+    "event_id":"EVT-00035",
+    "case_id":"CASE-0007",
+    "actor_type":"System",
+    "actor_id":"SYS-SANCTION",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-02-15T00:00:00",
+    "details":"Composite risk score: behavioral + geographic + product risk",
+    "evidence_reference":"ADR-MEDIA-SEARCH-001"
+  },
+  {
+    "event_id":"EVT-00036",
+    "case_id":"CASE-0008",
+    "actor_type":"Human",
+    "actor_id":"rajesh.kumar",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-02-16T00:00:00",
+    "details":"Risk score computed: 73\/100 based on risk model v3.2",
+    "evidence_reference":"BNM-FORM-001"
+  },
+  {
+    "event_id":"EVT-00037",
+    "case_id":"CASE-0005",
+    "actor_type":"System",
+    "actor_id":"SYS-KYC-VAL",
+    "action":"Evidence_Validated",
+    "timestamp":"2025-02-23T00:00:00",
+    "details":"Sanctions screening cleared for all counterparties",
+    "evidence_reference":"RISK-MODEL-OUTPUT-001"
+  },
+  {
+    "event_id":"EVT-00038",
+    "case_id":"CASE-0001",
+    "actor_type":"System",
+    "actor_id":"SYS-WORKFLOW",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-03-04T00:00:00",
+    "details":"Customer risk rating updated from Low to Low",
+    "evidence_reference":"EVID-005"
+  },
+  {
+    "event_id":"EVT-00039",
+    "case_id":"CASE-0020",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-001",
+    "action":"Closed",
+    "timestamp":"2025-03-07T00:00:00",
+    "details":"Case closed: customer provided satisfactory documentation",
+    "evidence_reference":"EVID-001"
+  },
+  {
+    "event_id":"EVT-00040",
+    "case_id":"CASE-0008",
+    "actor_type":"Human",
+    "actor_id":"ahmad.ibrahim",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-03-10T00:00:00",
+    "details":"Transaction risk assessment: High risk level assigned",
+    "evidence_reference":"SCREENSHOT-002"
+  },
+  {
+    "event_id":"EVT-00041",
+    "case_id":"CASE-0019",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Closed",
+    "timestamp":"2025-03-12T00:00:00",
+    "details":"Case closed: no suspicious activity identified",
+    "evidence_reference":"EVID-004"
+  },
+  {
+    "event_id":"EVT-00042",
+    "case_id":"CASE-0003",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Closed",
+    "timestamp":"2025-03-18T00:00:00",
+    "details":"Case closed: risk mitigated through enhanced monitoring",
+    "evidence_reference":"TXN-EXTRACT-001"
+  },
+  {
+    "event_id":"EVT-00043",
+    "case_id":"CASE-0028",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-03-21T00:00:00",
+    "details":"Geographic risk factor: exposure to Singapore rated High",
+    "evidence_reference":"BNM-FORM-001"
+  },
+  {
+    "event_id":"EVT-00044",
+    "case_id":"CASE-0005",
+    "actor_type":"Human",
+    "actor_id":"vincent.lim",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-03-22T00:00:00",
+    "details":"Composite risk score: behavioral + geographic + product risk",
+    "evidence_reference":"TXN-EXTRACT-001"
+  },
+  {
+    "event_id":"EVT-00045",
+    "case_id":"CASE-0020",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-03-23T00:00:00",
+    "details":"Risk score computed: 59\/100 based on risk model v3.2",
+    "evidence_reference":"DOC-REF-001"
+  },
+  {
+    "event_id":"EVT-00046",
+    "case_id":"CASE-0018",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Approval_Requested",
+    "timestamp":"2025-03-25T00:00:00",
+    "details":"Enhanced due diligence plan approval requested",
+    "evidence_reference":"ADR-MEDIA-SEARCH-001"
+  },
+  {
+    "event_id":"EVT-00047",
+    "case_id":"CASE-0011",
+    "actor_type":"System",
+    "actor_id":"SYS-WORKFLOW",
+    "action":"Rejected",
+    "timestamp":"2025-03-25T00:00:00",
+    "details":"Proposal rejected: escalate to senior management instead",
+    "evidence_reference":"DOC-REF-002"
+  },
+  {
+    "event_id":"EVT-00048",
+    "case_id":"CASE-0004",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Rejected",
+    "timestamp":"2025-03-25T00:00:00",
+    "details":"Case closure rejected: additional evidence required",
+    "evidence_reference":"SOF-DOCUMENT-001"
+  },
+  {
+    "event_id":"EVT-00049",
+    "case_id":"CASE-0001",
+    "actor_type":"System",
+    "actor_id":"SYS-TXN-MON",
+    "action":"Case_Created",
+    "timestamp":"2025-03-25T00:00:00",
+    "details":"Case created following regulatory examination finding",
+    "evidence_reference":"AUDIT-TRAIL-001"
+  },
+  {
+    "event_id":"EVT-00050",
+    "case_id":"CASE-0008",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Approval_Requested",
+    "timestamp":"2025-03-27T00:00:00",
+    "details":"STR filing approval requested from MLRO",
+    "evidence_reference":"UBO-DECLARATION-001"
+  },
+  {
+    "event_id":"EVT-00051",
+    "case_id":"CASE-0027",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Report_Generated",
+    "timestamp":"2025-03-27T00:00:00",
+    "details":"KYC deficiency report created for customer file",
+    "evidence_reference":"SCREENSHOT-002"
+  },
+  {
+    "event_id":"EVT-00052",
+    "case_id":"CASE-0024",
+    "actor_type":"Human",
+    "actor_id":"vincent.lim",
+    "action":"Case_Created",
+    "timestamp":"2025-03-30T00:00:00",
+    "details":"Case created following regulatory examination finding",
+    "evidence_reference":"SCREENSHOT-002"
+  },
+  {
+    "event_id":"EVT-00053",
+    "case_id":"CASE-0004",
+    "actor_type":"System",
+    "actor_id":"SYS-SANCTION",
+    "action":"Approved",
+    "timestamp":"2025-04-07T00:00:00",
+    "details":"Customer account restriction approved",
+    "evidence_reference":"TXN-EXTRACT-001"
+  },
+  {
+    "event_id":"EVT-00054",
+    "case_id":"CASE-0024",
+    "actor_type":"Human",
+    "actor_id":"nurul.aminah",
+    "action":"Closed",
+    "timestamp":"2025-04-11T00:00:00",
+    "details":"Case closed: risk mitigated through enhanced monitoring",
+    "evidence_reference":"KYC-PACKAGE-001"
+  },
+  {
+    "event_id":"EVT-00055",
+    "case_id":"CASE-0006",
+    "actor_type":"Human",
+    "actor_id":"khairul.anwar",
+    "action":"Closed",
+    "timestamp":"2025-04-14T00:00:00",
+    "details":"Case closed: customer provided satisfactory documentation",
+    "evidence_reference":"AUDIT-TRAIL-002"
+  },
+  {
+    "event_id":"EVT-00056",
+    "case_id":"CASE-0008",
+    "actor_type":"Human",
+    "actor_id":"khairul.anwar",
+    "action":"Closed",
+    "timestamp":"2025-04-20T00:00:00",
+    "details":"Case closed: no suspicious activity identified",
+    "evidence_reference":"EVID-002"
+  },
+  {
+    "event_id":"EVT-00057",
+    "case_id":"CASE-0003",
+    "actor_type":"Human",
+    "actor_id":"priya.sharma",
+    "action":"Report_Generated",
+    "timestamp":"2025-04-21T00:00:00",
+    "details":"Regulatory report CBNK-10814 prepared for submission",
+    "evidence_reference":"AUDIT-TRAIL-002"
+  },
+  {
+    "event_id":"EVT-00058",
+    "case_id":"CASE-0018",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Report_Generated",
+    "timestamp":"2025-04-22T00:00:00",
+    "details":"Suspicious Transaction Report generated for case review",
+    "evidence_reference":"DOC-REF-002"
+  },
+  {
+    "event_id":"EVT-00059",
+    "case_id":"CASE-0017",
+    "actor_type":"Human",
+    "actor_id":"sarah.tan",
+    "action":"Approval_Requested",
+    "timestamp":"2025-04-24T00:00:00",
+    "details":"STR filing approval requested from MLRO",
+    "evidence_reference":"EVID-002"
+  },
+  {
+    "event_id":"EVT-00060",
+    "case_id":"CASE-0018",
+    "actor_type":"Human",
+    "actor_id":"nurul.aminah",
+    "action":"Case_Created",
+    "timestamp":"2025-04-25T00:00:00",
+    "details":"Case created from PEP screening alert on customer",
+    "evidence_reference":"ADR-MEDIA-SEARCH-001"
+  },
+  {
+    "event_id":"EVT-00061",
+    "case_id":"CASE-0009",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Evidence_Validated",
+    "timestamp":"2025-04-27T00:00:00",
+    "details":"Beneficial ownership structure confirmed via registry search",
+    "evidence_reference":"SCREENSHOT-001"
+  },
+  {
+    "event_id":"EVT-00062",
+    "case_id":"CASE-0022",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Evidence_Validated",
+    "timestamp":"2025-05-02T00:00:00",
+    "details":"Beneficial ownership structure confirmed via registry search",
+    "evidence_reference":"EVID-001"
+  },
+  {
+    "event_id":"EVT-00063",
+    "case_id":"CASE-0027",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Approval_Requested",
+    "timestamp":"2025-05-09T00:00:00",
+    "details":"Customer relationship termination approval requested",
+    "evidence_reference":"SCREENSHOT-001"
+  },
+  {
+    "event_id":"EVT-00064",
+    "case_id":"CASE-0009",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Report_Generated",
+    "timestamp":"2025-05-10T00:00:00",
+    "details":"Management summary report generated for compliance committee",
+    "evidence_reference":"UBO-DECLARATION-001"
+  },
+  {
+    "event_id":"EVT-00065",
+    "case_id":"CASE-0016",
+    "actor_type":"Human",
+    "actor_id":"rajesh.kumar",
+    "action":"Report_Generated",
+    "timestamp":"2025-05-12T00:00:00",
+    "details":"Risk assessment report compiled for MLRO review",
+    "evidence_reference":"DOC-REF-001"
+  },
+  {
+    "event_id":"EVT-00066",
+    "case_id":"CASE-0028",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-001",
+    "action":"Case_Created",
+    "timestamp":"2025-05-14T00:00:00",
+    "details":"Case created following regulatory examination finding",
+    "evidence_reference":"SANCTIONS-CHECK-001"
+  },
+  {
+    "event_id":"EVT-00067",
+    "case_id":"CASE-0010",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-001",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-05-15T00:00:00",
+    "details":"Composite risk score: behavioral + geographic + product risk",
+    "evidence_reference":"SCREENSHOT-001"
+  },
+  {
+    "event_id":"EVT-00068",
+    "case_id":"CASE-0021",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Escalated",
+    "timestamp":"2025-05-15T00:00:00",
+    "details":"Case escalated to MLRO for senior review",
+    "evidence_reference":"PEP-SCREEN-RESULT-001"
+  },
+  {
+    "event_id":"EVT-00069",
+    "case_id":"CASE-0026",
+    "actor_type":"Human",
+    "actor_id":"liwei.chen",
+    "action":"Report_Generated",
+    "timestamp":"2025-05-17T00:00:00",
+    "details":"Suspicious Transaction Report generated for case review",
+    "evidence_reference":"AUDIT-TRAIL-002"
+  },
+  {
+    "event_id":"EVT-00070",
+    "case_id":"CASE-0013",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Approved",
+    "timestamp":"2025-05-18T00:00:00",
+    "details":"Customer account restriction approved",
+    "evidence_reference":"TXN-EXTRACT-001"
+  },
+  {
+    "event_id":"EVT-00071",
+    "case_id":"CASE-0024",
+    "actor_type":"System",
+    "actor_id":"SYS-SANCTION",
+    "action":"Rejected",
+    "timestamp":"2025-05-18T00:00:00",
+    "details":"Account restriction rejected: review risk assessment first",
+    "evidence_reference":"EVID-001"
+  },
+  {
+    "event_id":"EVT-00072",
+    "case_id":"CASE-0014",
+    "actor_type":"Human",
+    "actor_id":"faridah.hassan",
+    "action":"Approval_Requested",
+    "timestamp":"2025-05-19T00:00:00",
+    "details":"STR filing approval requested from MLRO",
+    "evidence_reference":"SCREENSHOT-002"
+  },
+  {
+    "event_id":"EVT-00073",
+    "case_id":"CASE-0013",
+    "actor_type":"Human",
+    "actor_id":"aisyah.rahman",
+    "action":"Rejected",
+    "timestamp":"2025-05-20T00:00:00",
+    "details":"EDD plan rejected: needs more detailed investigation",
+    "evidence_reference":"AUDIT-TRAIL-002"
+  },
+  {
+    "event_id":"EVT-00074",
+    "case_id":"CASE-0025",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-001",
+    "action":"Approval_Requested",
+    "timestamp":"2025-05-20T00:00:00",
+    "details":"Customer relationship termination approval requested",
+    "evidence_reference":"AUDIT-TRAIL-002"
+  },
+  {
+    "event_id":"EVT-00075",
+    "case_id":"CASE-0009",
+    "actor_type":"Human",
+    "actor_id":"khairul.anwar",
+    "action":"Case_Created",
+    "timestamp":"2025-05-21T00:00:00",
+    "details":"Manual case creation by compliance officer for customer review",
+    "evidence_reference":"EVID-001"
+  },
+  {
+    "event_id":"EVT-00076",
+    "case_id":"CASE-0016",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Closed",
+    "timestamp":"2025-05-22T00:00:00",
+    "details":"Case closed: risk mitigated through enhanced monitoring",
+    "evidence_reference":"BNM-FORM-001"
+  },
+  {
+    "event_id":"EVT-00077",
+    "case_id":"CASE-0025",
+    "actor_type":"Human",
+    "actor_id":"priya.sharma",
+    "action":"Report_Generated",
+    "timestamp":"2025-05-22T00:00:00",
+    "details":"Management summary report generated for compliance committee",
+    "evidence_reference":"SCREENSHOT-001"
+  },
+  {
+    "event_id":"EVT-00078",
+    "case_id":"CASE-0025",
+    "actor_type":"Human",
+    "actor_id":"liwei.chen",
+    "action":"Approved",
+    "timestamp":"2025-05-25T00:00:00",
+    "details":"Customer account restriction approved",
+    "evidence_reference":"SOF-DOCUMENT-001"
+  },
+  {
+    "event_id":"EVT-00079",
+    "case_id":"CASE-0015",
+    "actor_type":"Human",
+    "actor_id":"ahmad.ibrahim",
+    "action":"Case_Created",
+    "timestamp":"2025-05-27T00:00:00",
+    "details":"Manual case creation by compliance officer for customer review",
+    "evidence_reference":"UBO-DECLARATION-001"
+  },
+  {
+    "event_id":"EVT-00080",
+    "case_id":"CASE-0026",
+    "actor_type":"Human",
+    "actor_id":"rajesh.kumar",
+    "action":"Risk_Calculated",
+    "timestamp":"2025-05-30T00:00:00",
+    "details":"Customer risk rating updated from Low to Medium",
+    "evidence_reference":"EVID-004"
+  },
+  {
+    "event_id":"EVT-00081",
+    "case_id":"CASE-0023",
+    "actor_type":"Human",
+    "actor_id":"ahmad.ibrahim",
+    "action":"Report_Generated",
+    "timestamp":"2025-06-01T00:00:00",
+    "details":"Suspicious Transaction Report generated for case review",
+    "evidence_reference":"BNM-FORM-001"
+  },
+  {
+    "event_id":"EVT-00082",
+    "case_id":"CASE-0010",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Report_Generated",
+    "timestamp":"2025-06-01T00:00:00",
+    "details":"KYC deficiency report created for customer file",
+    "evidence_reference":"TXN-EXTRACT-001"
+  },
+  {
+    "event_id":"EVT-00083",
+    "case_id":"CASE-0012",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Rejected",
+    "timestamp":"2025-06-02T00:00:00",
+    "details":"STR filing rejected: insufficient supporting documentation",
+    "evidence_reference":"SOF-DOCUMENT-001"
+  },
+  {
+    "event_id":"EVT-00084",
+    "case_id":"CASE-0011",
+    "actor_type":"Human",
+    "actor_id":"khairul.anwar",
+    "action":"Approved",
+    "timestamp":"2025-06-03T00:00:00",
+    "details":"Case closure approved by MLRO",
+    "evidence_reference":"EVID-002"
+  },
+  {
+    "event_id":"EVT-00085",
+    "case_id":"CASE-0016",
+    "actor_type":"System",
+    "actor_id":"SYS-TXN-MON",
+    "action":"Closed",
+    "timestamp":"2025-06-04T00:00:00",
+    "details":"Case closed: customer provided satisfactory documentation",
+    "evidence_reference":"BNM-FORM-002"
+  },
+  {
+    "event_id":"EVT-00086",
+    "case_id":"CASE-0013",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Escalated",
+    "timestamp":"2025-06-05T00:00:00",
+    "details":"Case escalated to MLRO for senior review",
+    "evidence_reference":"BNM-FORM-001"
+  },
+  {
+    "event_id":"EVT-00087",
+    "case_id":"CASE-0020",
+    "actor_type":"Human",
+    "actor_id":"aisyah.rahman",
+    "action":"Case_Created",
+    "timestamp":"2025-06-05T00:00:00",
+    "details":"Batch case creation for quarterly high-risk customer review",
+    "evidence_reference":"ADR-MEDIA-SEARCH-001"
+  },
+  {
+    "event_id":"EVT-00088",
+    "case_id":"CASE-0009",
+    "actor_type":"Human",
+    "actor_id":"michael.ong",
+    "action":"Report_Generated",
+    "timestamp":"2025-06-06T00:00:00",
+    "details":"Risk assessment report compiled for MLRO review",
+    "evidence_reference":"EVID-004"
+  },
+  {
+    "event_id":"EVT-00089",
+    "case_id":"CASE-0001",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-001",
+    "action":"Closed",
+    "timestamp":"2025-06-06T00:00:00",
+    "details":"Case closed: risk mitigated through enhanced monitoring",
+    "evidence_reference":"SOF-DOCUMENT-001"
+  },
+  {
+    "event_id":"EVT-00090",
+    "case_id":"CASE-0006",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Rejected",
+    "timestamp":"2025-06-09T00:00:00",
+    "details":"Account restriction rejected: review risk assessment first",
+    "evidence_reference":"PEP-SCREEN-RESULT-001"
+  },
+  {
+    "event_id":"EVT-00091",
+    "case_id":"CASE-0023",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Case_Created",
+    "timestamp":"2025-06-10T00:00:00",
+    "details":"Case created following regulatory examination finding",
+    "evidence_reference":"EVID-002"
+  },
+  {
+    "event_id":"EVT-00092",
+    "case_id":"CASE-0018",
+    "actor_type":"Human",
+    "actor_id":"sarah.tan",
+    "action":"Evidence_Validated",
+    "timestamp":"2025-06-11T00:00:00",
+    "details":"Adverse media check completed: no negative findings",
+    "evidence_reference":"DOC-REF-001"
+  },
+  {
+    "event_id":"EVT-00093",
+    "case_id":"CASE-0029",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-002",
+    "action":"Case_Created",
+    "timestamp":"2025-06-13T00:00:00",
+    "details":"Batch case creation for quarterly high-risk customer review",
+    "evidence_reference":"EVID-005"
+  },
+  {
+    "event_id":"EVT-00094",
+    "case_id":"CASE-0016",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-001",
+    "action":"Approval_Requested",
+    "timestamp":"2025-06-13T00:00:00",
+    "details":"STR filing approval requested from MLRO",
+    "evidence_reference":"KYC-PACKAGE-001"
+  },
+  {
+    "event_id":"EVT-00095",
+    "case_id":"CASE-0004",
+    "actor_type":"Human",
+    "actor_id":"sarah.tan",
+    "action":"Approval_Requested",
+    "timestamp":"2025-06-17T00:00:00",
+    "details":"Customer relationship termination approval requested",
+    "evidence_reference":"SCREENSHOT-002"
+  },
+  {
+    "event_id":"EVT-00096",
+    "case_id":"CASE-0027",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-003",
+    "action":"Evidence_Validated",
+    "timestamp":"2025-06-22T00:00:00",
+    "details":"Adverse media check completed: no negative findings",
+    "evidence_reference":"AUDIT-TRAIL-002"
+  },
+  {
+    "event_id":"EVT-00097",
+    "case_id":"CASE-0009",
+    "actor_type":"System",
+    "actor_id":"SYS-KYC-VAL",
+    "action":"Escalated",
+    "timestamp":"2025-06-23T00:00:00",
+    "details":"Escalated to legal team for regulatory guidance",
+    "evidence_reference":"EVID-005"
+  },
+  {
+    "event_id":"EVT-00098",
+    "case_id":"CASE-0013",
+    "actor_type":"Human",
+    "actor_id":"khairul.anwar",
+    "action":"Evidence_Validated",
+    "timestamp":"2025-06-26T00:00:00",
+    "details":"Beneficial ownership structure confirmed via registry search",
+    "evidence_reference":"SANCTIONS-CHECK-001"
+  },
+  {
+    "event_id":"EVT-00099",
+    "case_id":"CASE-0016",
+    "actor_type":"Human",
+    "actor_id":"liwei.chen",
+    "action":"Approval_Requested",
+    "timestamp":"2025-06-26T00:00:00",
+    "details":"Enhanced due diligence plan approval requested",
+    "evidence_reference":"BNM-FORM-002"
+  },
+  {
+    "event_id":"EVT-00100",
+    "case_id":"CASE-0014",
+    "actor_type":"Agent",
+    "actor_id":"AGENT-AI-004",
+    "action":"Approved",
+    "timestamp":"2025-06-30T00:00:00",
+    "details":"STR filing approved for submission to BNM",
+    "evidence_reference":"AUDIT-TRAIL-001"
+  }
+]

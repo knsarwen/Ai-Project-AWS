@@ -1,0 +1,101 @@
+event_id,case_id,actor_type,actor_id,action,timestamp,details,evidence_reference
+EVT-00001,CASE-0021,Human,rajesh.kumar,Risk_Calculated,2024-06-22T00:00:00,Composite risk score: behavioral + geographic + product risk,SOF-DOCUMENT-001
+EVT-00002,CASE-0022,Human,michael.ong,Case_Created,2024-06-28T00:00:00,Case created from PEP screening alert on customer,AUDIT-TRAIL-002
+EVT-00003,CASE-0019,Agent,AGENT-AI-001,Case_Created,2024-07-11T00:00:00,Case automatically created from transaction monitoring alert #2297,SCREENSHOT-001
+EVT-00004,CASE-0019,System,SYS-ALERT,Risk_Calculated,2024-07-26T00:00:00,Risk score computed: 74/100 based on risk model v3.2,UBO-DECLARATION-001
+EVT-00005,CASE-0021,Human,rajesh.kumar,Case_Created,2024-09-01T00:00:00,Case created following regulatory examination finding,SCREENSHOT-001
+EVT-00006,CASE-0003,Agent,AGENT-AI-004,Case_Created,2024-09-02T00:00:00,Case created following regulatory examination finding,SOF-DOCUMENT-001
+EVT-00007,CASE-0022,Human,faridah.hassan,Approved,2024-09-16T00:00:00,Regulatory response approved for submission,INTERNAL-MEMO-001
+EVT-00008,CASE-0002,Agent,AGENT-AI-004,Escalated,2024-09-21T00:00:00,Escalated to BNM: mandatory reporting triggered,SCREENSHOT-001
+EVT-00009,CASE-0022,System,SYS-KYC-VAL,Closed,2024-09-28T00:00:00,Case closed with recommendation for ongoing surveillance,EVID-003
+EVT-00010,CASE-0017,Agent,AGENT-AI-003,Rejected,2024-10-11T00:00:00,Proposal rejected: escalate to senior management instead,RISK-MODEL-OUTPUT-001
+EVT-00011,CASE-0015,Agent,AGENT-AI-004,Approval_Requested,2024-10-31T00:00:00,Case closure approval requested from team lead,SANCTIONS-CHECK-001
+EVT-00012,CASE-0001,Agent,AGENT-AI-004,Rejected,2024-11-09T00:00:00,Case closure rejected: additional evidence required,DOC-REF-002
+EVT-00013,CASE-0007,Agent,AGENT-AI-004,Approval_Requested,2024-11-14T00:00:00,Enhanced due diligence plan approval requested,ADR-MEDIA-SEARCH-001
+EVT-00014,CASE-0003,Agent,AGENT-AI-002,Risk_Calculated,2024-11-19T00:00:00,Customer risk rating updated from Low to Medium,EVID-005
+EVT-00015,CASE-0007,Human,ahmad.ibrahim,Rejected,2024-11-30T00:00:00,EDD plan rejected: needs more detailed investigation,SOF-DOCUMENT-001
+EVT-00016,CASE-0006,Agent,AGENT-AI-004,Evidence_Validated,2024-12-03T00:00:00,Sanctions screening cleared for all counterparties,SANCTIONS-CHECK-001
+EVT-00017,CASE-0006,Human,vincent.lim,Report_Generated,2024-12-03T00:00:00,Suspicious Transaction Report generated for case review,RISK-MODEL-OUTPUT-001
+EVT-00018,CASE-0025,System,SYS-WORKFLOW,Risk_Calculated,2024-12-06T00:00:00,Composite risk score: behavioral + geographic + product risk,DOC-REF-001
+EVT-00019,CASE-0022,System,SYS-KYC-VAL,Approved,2024-12-09T00:00:00,Case closure approved by Head of Compliance,SCREENSHOT-001
+EVT-00020,CASE-0005,Agent,AGENT-AI-004,Rejected,2024-12-11T00:00:00,Proposal rejected: escalate to senior management instead,PEP-SCREEN-RESULT-001
+EVT-00021,CASE-0003,Human,liwei.chen,Evidence_Validated,2024-12-13T00:00:00,"KYC documents verified: National ID, Proof of Address valid",SANCTIONS-CHECK-001
+EVT-00022,CASE-0012,Human,sarah.tan,Report_Generated,2024-12-24T00:00:00,Management summary report generated for compliance committee,INTERNAL-MEMO-001
+EVT-00023,CASE-0012,Agent,AGENT-AI-003,Approval_Requested,2025-01-04T00:00:00,STR filing approval requested from MLRO,UBO-DECLARATION-001
+EVT-00024,CASE-0002,Agent,AGENT-AI-003,Evidence_Validated,2025-01-10T00:00:00,Enhanced due diligence file reviewed and validated,PEP-SCREEN-RESULT-001
+EVT-00025,CASE-0017,Human,michael.ong,Risk_Calculated,2025-01-14T00:00:00,Transaction risk assessment: High risk level assigned,AUDIT-TRAIL-002
+EVT-00026,CASE-0025,System,SYS-KYC-VAL,Report_Generated,2025-01-15T00:00:00,Risk assessment report compiled for MLRO review,RISK-MODEL-OUTPUT-001
+EVT-00027,CASE-0005,System,SYS-TXN-MON,Closed,2025-01-19T00:00:00,Case closed after successful STR filing,AUDIT-TRAIL-002
+EVT-00028,CASE-0005,Human,rajesh.kumar,Escalated,2025-01-21T00:00:00,Escalated to senior management: potential reputational risk,EVID-002
+EVT-00029,CASE-0014,Agent,AGENT-AI-004,Approved,2025-01-23T00:00:00,Case closure approved by Branch Manager,BNM-FORM-002
+EVT-00030,CASE-0027,Human,khairul.anwar,Evidence_Validated,2025-01-25T00:00:00,Beneficial ownership structure confirmed via registry search,BNM-FORM-002
+EVT-00031,CASE-0017,Human,ahmad.ibrahim,Report_Generated,2025-01-28T00:00:00,Risk assessment report compiled for MLRO review,EVID-001
+EVT-00032,CASE-0024,Agent,AGENT-AI-001,Risk_Calculated,2025-02-04T00:00:00,Geographic risk factor: exposure to Indonesia rated Low,SOF-DOCUMENT-001
+EVT-00033,CASE-0020,Agent,AGENT-AI-001,Risk_Calculated,2025-02-06T00:00:00,Customer risk rating updated from Medium to Medium,DOC-REF-002
+EVT-00034,CASE-0008,System,SYS-TXN-MON,Evidence_Validated,2025-02-08T00:00:00,Transaction history reviewed: 6 months of data analyzed,SOF-DOCUMENT-001
+EVT-00035,CASE-0007,System,SYS-SANCTION,Risk_Calculated,2025-02-15T00:00:00,Composite risk score: behavioral + geographic + product risk,ADR-MEDIA-SEARCH-001
+EVT-00036,CASE-0008,Human,rajesh.kumar,Risk_Calculated,2025-02-16T00:00:00,Risk score computed: 73/100 based on risk model v3.2,BNM-FORM-001
+EVT-00037,CASE-0005,System,SYS-KYC-VAL,Evidence_Validated,2025-02-23T00:00:00,Sanctions screening cleared for all counterparties,RISK-MODEL-OUTPUT-001
+EVT-00038,CASE-0001,System,SYS-WORKFLOW,Risk_Calculated,2025-03-04T00:00:00,Customer risk rating updated from Low to Low,EVID-005
+EVT-00039,CASE-0020,Agent,AGENT-AI-001,Closed,2025-03-07T00:00:00,Case closed: customer provided satisfactory documentation,EVID-001
+EVT-00040,CASE-0008,Human,ahmad.ibrahim,Risk_Calculated,2025-03-10T00:00:00,Transaction risk assessment: High risk level assigned,SCREENSHOT-002
+EVT-00041,CASE-0019,Agent,AGENT-AI-002,Closed,2025-03-12T00:00:00,Case closed: no suspicious activity identified,EVID-004
+EVT-00042,CASE-0003,Agent,AGENT-AI-003,Closed,2025-03-18T00:00:00,Case closed: risk mitigated through enhanced monitoring,TXN-EXTRACT-001
+EVT-00043,CASE-0028,Agent,AGENT-AI-004,Risk_Calculated,2025-03-21T00:00:00,Geographic risk factor: exposure to Singapore rated High,BNM-FORM-001
+EVT-00044,CASE-0005,Human,vincent.lim,Risk_Calculated,2025-03-22T00:00:00,Composite risk score: behavioral + geographic + product risk,TXN-EXTRACT-001
+EVT-00045,CASE-0020,Agent,AGENT-AI-002,Risk_Calculated,2025-03-23T00:00:00,Risk score computed: 59/100 based on risk model v3.2,DOC-REF-001
+EVT-00046,CASE-0018,Agent,AGENT-AI-002,Approval_Requested,2025-03-25T00:00:00,Enhanced due diligence plan approval requested,ADR-MEDIA-SEARCH-001
+EVT-00047,CASE-0011,System,SYS-WORKFLOW,Rejected,2025-03-25T00:00:00,Proposal rejected: escalate to senior management instead,DOC-REF-002
+EVT-00048,CASE-0004,Agent,AGENT-AI-004,Rejected,2025-03-25T00:00:00,Case closure rejected: additional evidence required,SOF-DOCUMENT-001
+EVT-00049,CASE-0001,System,SYS-TXN-MON,Case_Created,2025-03-25T00:00:00,Case created following regulatory examination finding,AUDIT-TRAIL-001
+EVT-00050,CASE-0008,Agent,AGENT-AI-002,Approval_Requested,2025-03-27T00:00:00,STR filing approval requested from MLRO,UBO-DECLARATION-001
+EVT-00051,CASE-0027,Agent,AGENT-AI-004,Report_Generated,2025-03-27T00:00:00,KYC deficiency report created for customer file,SCREENSHOT-002
+EVT-00052,CASE-0024,Human,vincent.lim,Case_Created,2025-03-30T00:00:00,Case created following regulatory examination finding,SCREENSHOT-002
+EVT-00053,CASE-0004,System,SYS-SANCTION,Approved,2025-04-07T00:00:00,Customer account restriction approved,TXN-EXTRACT-001
+EVT-00054,CASE-0024,Human,nurul.aminah,Closed,2025-04-11T00:00:00,Case closed: risk mitigated through enhanced monitoring,KYC-PACKAGE-001
+EVT-00055,CASE-0006,Human,khairul.anwar,Closed,2025-04-14T00:00:00,Case closed: customer provided satisfactory documentation,AUDIT-TRAIL-002
+EVT-00056,CASE-0008,Human,khairul.anwar,Closed,2025-04-20T00:00:00,Case closed: no suspicious activity identified,EVID-002
+EVT-00057,CASE-0003,Human,priya.sharma,Report_Generated,2025-04-21T00:00:00,Regulatory report CBNK-10814 prepared for submission,AUDIT-TRAIL-002
+EVT-00058,CASE-0018,Agent,AGENT-AI-002,Report_Generated,2025-04-22T00:00:00,Suspicious Transaction Report generated for case review,DOC-REF-002
+EVT-00059,CASE-0017,Human,sarah.tan,Approval_Requested,2025-04-24T00:00:00,STR filing approval requested from MLRO,EVID-002
+EVT-00060,CASE-0018,Human,nurul.aminah,Case_Created,2025-04-25T00:00:00,Case created from PEP screening alert on customer,ADR-MEDIA-SEARCH-001
+EVT-00061,CASE-0009,Agent,AGENT-AI-002,Evidence_Validated,2025-04-27T00:00:00,Beneficial ownership structure confirmed via registry search,SCREENSHOT-001
+EVT-00062,CASE-0022,Agent,AGENT-AI-002,Evidence_Validated,2025-05-02T00:00:00,Beneficial ownership structure confirmed via registry search,EVID-001
+EVT-00063,CASE-0027,Agent,AGENT-AI-003,Approval_Requested,2025-05-09T00:00:00,Customer relationship termination approval requested,SCREENSHOT-001
+EVT-00064,CASE-0009,Agent,AGENT-AI-002,Report_Generated,2025-05-10T00:00:00,Management summary report generated for compliance committee,UBO-DECLARATION-001
+EVT-00065,CASE-0016,Human,rajesh.kumar,Report_Generated,2025-05-12T00:00:00,Risk assessment report compiled for MLRO review,DOC-REF-001
+EVT-00066,CASE-0028,Agent,AGENT-AI-001,Case_Created,2025-05-14T00:00:00,Case created following regulatory examination finding,SANCTIONS-CHECK-001
+EVT-00067,CASE-0010,Agent,AGENT-AI-001,Risk_Calculated,2025-05-15T00:00:00,Composite risk score: behavioral + geographic + product risk,SCREENSHOT-001
+EVT-00068,CASE-0021,Agent,AGENT-AI-004,Escalated,2025-05-15T00:00:00,Case escalated to MLRO for senior review,PEP-SCREEN-RESULT-001
+EVT-00069,CASE-0026,Human,liwei.chen,Report_Generated,2025-05-17T00:00:00,Suspicious Transaction Report generated for case review,AUDIT-TRAIL-002
+EVT-00070,CASE-0013,Agent,AGENT-AI-002,Approved,2025-05-18T00:00:00,Customer account restriction approved,TXN-EXTRACT-001
+EVT-00071,CASE-0024,System,SYS-SANCTION,Rejected,2025-05-18T00:00:00,Account restriction rejected: review risk assessment first,EVID-001
+EVT-00072,CASE-0014,Human,faridah.hassan,Approval_Requested,2025-05-19T00:00:00,STR filing approval requested from MLRO,SCREENSHOT-002
+EVT-00073,CASE-0013,Human,aisyah.rahman,Rejected,2025-05-20T00:00:00,EDD plan rejected: needs more detailed investigation,AUDIT-TRAIL-002
+EVT-00074,CASE-0025,Agent,AGENT-AI-001,Approval_Requested,2025-05-20T00:00:00,Customer relationship termination approval requested,AUDIT-TRAIL-002
+EVT-00075,CASE-0009,Human,khairul.anwar,Case_Created,2025-05-21T00:00:00,Manual case creation by compliance officer for customer review,EVID-001
+EVT-00076,CASE-0016,Agent,AGENT-AI-003,Closed,2025-05-22T00:00:00,Case closed: risk mitigated through enhanced monitoring,BNM-FORM-001
+EVT-00077,CASE-0025,Human,priya.sharma,Report_Generated,2025-05-22T00:00:00,Management summary report generated for compliance committee,SCREENSHOT-001
+EVT-00078,CASE-0025,Human,liwei.chen,Approved,2025-05-25T00:00:00,Customer account restriction approved,SOF-DOCUMENT-001
+EVT-00079,CASE-0015,Human,ahmad.ibrahim,Case_Created,2025-05-27T00:00:00,Manual case creation by compliance officer for customer review,UBO-DECLARATION-001
+EVT-00080,CASE-0026,Human,rajesh.kumar,Risk_Calculated,2025-05-30T00:00:00,Customer risk rating updated from Low to Medium,EVID-004
+EVT-00081,CASE-0023,Human,ahmad.ibrahim,Report_Generated,2025-06-01T00:00:00,Suspicious Transaction Report generated for case review,BNM-FORM-001
+EVT-00082,CASE-0010,Agent,AGENT-AI-003,Report_Generated,2025-06-01T00:00:00,KYC deficiency report created for customer file,TXN-EXTRACT-001
+EVT-00083,CASE-0012,Agent,AGENT-AI-004,Rejected,2025-06-02T00:00:00,STR filing rejected: insufficient supporting documentation,SOF-DOCUMENT-001
+EVT-00084,CASE-0011,Human,khairul.anwar,Approved,2025-06-03T00:00:00,Case closure approved by MLRO,EVID-002
+EVT-00085,CASE-0016,System,SYS-TXN-MON,Closed,2025-06-04T00:00:00,Case closed: customer provided satisfactory documentation,BNM-FORM-002
+EVT-00086,CASE-0013,Agent,AGENT-AI-003,Escalated,2025-06-05T00:00:00,Case escalated to MLRO for senior review,BNM-FORM-001
+EVT-00087,CASE-0020,Human,aisyah.rahman,Case_Created,2025-06-05T00:00:00,Batch case creation for quarterly high-risk customer review,ADR-MEDIA-SEARCH-001
+EVT-00088,CASE-0009,Human,michael.ong,Report_Generated,2025-06-06T00:00:00,Risk assessment report compiled for MLRO review,EVID-004
+EVT-00089,CASE-0001,Agent,AGENT-AI-001,Closed,2025-06-06T00:00:00,Case closed: risk mitigated through enhanced monitoring,SOF-DOCUMENT-001
+EVT-00090,CASE-0006,Agent,AGENT-AI-002,Rejected,2025-06-09T00:00:00,Account restriction rejected: review risk assessment first,PEP-SCREEN-RESULT-001
+EVT-00091,CASE-0023,Agent,AGENT-AI-003,Case_Created,2025-06-10T00:00:00,Case created following regulatory examination finding,EVID-002
+EVT-00092,CASE-0018,Human,sarah.tan,Evidence_Validated,2025-06-11T00:00:00,Adverse media check completed: no negative findings,DOC-REF-001
+EVT-00093,CASE-0029,Agent,AGENT-AI-002,Case_Created,2025-06-13T00:00:00,Batch case creation for quarterly high-risk customer review,EVID-005
+EVT-00094,CASE-0016,Agent,AGENT-AI-001,Approval_Requested,2025-06-13T00:00:00,STR filing approval requested from MLRO,KYC-PACKAGE-001
+EVT-00095,CASE-0004,Human,sarah.tan,Approval_Requested,2025-06-17T00:00:00,Customer relationship termination approval requested,SCREENSHOT-002
+EVT-00096,CASE-0027,Agent,AGENT-AI-003,Evidence_Validated,2025-06-22T00:00:00,Adverse media check completed: no negative findings,AUDIT-TRAIL-002
+EVT-00097,CASE-0009,System,SYS-KYC-VAL,Escalated,2025-06-23T00:00:00,Escalated to legal team for regulatory guidance,EVID-005
+EVT-00098,CASE-0013,Human,khairul.anwar,Evidence_Validated,2025-06-26T00:00:00,Beneficial ownership structure confirmed via registry search,SANCTIONS-CHECK-001
+EVT-00099,CASE-0016,Human,liwei.chen,Approval_Requested,2025-06-26T00:00:00,Enhanced due diligence plan approval requested,BNM-FORM-002
+EVT-00100,CASE-0014,Agent,AGENT-AI-004,Approved,2025-06-30T00:00:00,STR filing approved for submission to BNM,AUDIT-TRAIL-001

@@ -1,0 +1,31 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: "RegIntel AI Quick Start"
+Parameters:
+  ProjectName: { Type: String, Default: regintel-ai }
+Resources:
+  CognitoUserPool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      UserPoolName: !Sub "${ProjectName}-users"
+      AutoVerifiedAttributes: [email]
+      MfaConfiguration: OPTIONAL
+  DynamoDBCases:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: !Sub "${ProjectName}-cases"
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: case_id, AttributeType: S }
+        - { AttributeName: created_at, AttributeType: S }
+      KeySchema:
+        - { AttributeName: case_id, KeyType: HASH }
+        - { AttributeName: created_at, KeyType: RANGE }
+  S3Bucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub "${ProjectName}-documents-${AWS::AccountId}"
+      VersioningConfiguration: { Status: Enabled }
+Outputs:
+  CognitoPoolId: { Value: !Ref CognitoUserPool }
+  DynamoDBTable: { Value: !Ref DynamoDBCases }
+  S3Bucket: { Value: !Ref S3Bucket }

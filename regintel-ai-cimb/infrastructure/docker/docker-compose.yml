@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  regintel-ai:
+    build: { context: ../.., dockerfile: infrastructure/docker/Dockerfile }
+    ports: ["8501:8501"]
+    env_file: [../../.env]
+  localstack:
+    image: localstack/localstack:latest
+    ports: ["4566:4566"]
+    environment: ["SERVICES=dynamodb,s3", "DEFAULT_REGION=ap-southeast-1"]

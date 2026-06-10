@@ -1,0 +1,201 @@
+customer_id,full_name,id_type,id_number,nationality,date_of_birth,occupation,employer_name,annual_income_range,risk_rating,customer_segment,onboarding_date,last_kyc_review_date,kyc_status,expected_monthly_txn_volume,due_diligence_level,account_status,pep_flag,sanctions_flag
+C-001,Lau Jun,NRIC,550428-12-6227,Malaysian,1974-12-09,General Manager,OCBC Bank,300K-500K,Medium,Premium,2020-10-28,2021-12-31,Complete,29,CDD,Active,False,False
+C-002,Tay Yong,NRIC,220908-87-5313,Malaysian,1955-01-07,Legal Counsel,Trading Company,150K-300K,Low,Premium,2022-07-16,2022-11-28,Complete,60,SDD,Dormant,True,False
+C-003,Kavitha a/p Gopal,NRIC,170524-74-7019,Malaysian,2002-05-09,IT Support,Gamuda Berhad,30K-60K,Low,Retail,2020-07-20,2021-01-22,Complete,14,CDD,Dormant,False,False
+C-004,Intan bin Mat,NRIC,660928-01-1876,Malaysian,1998-03-05,Senior Director,Government Department,500K-1M,Medium,Premium,2022-10-25,2024-01-13,Complete,53,CDD,Active,False,False
+C-005,Ho Siong,NRIC,880405-47-2646,Malaysian,1998-05-23,Country Head,MBSB Bank,1M-5M,Medium,Corporate,2022-08-20,2023-04-06,Complete,257,SDD,Dormant,False,False
+C-006,Phua Ming,NRIC,980925-16-2103,Malaysian,1992-08-22,Procurement Officer,Hong Leong Bank,60K-100K,Low,Retail,2024-12-01,,Pending,39,SDD,Active,False,False
+C-007,Ho Leng,NRIC,140208-28-1049,Malaysian,1980-05-01,Business Owner,Standard Chartered Malaysia,300K-500K,High,SME,2021-06-21,2025-06-09,Complete,58,EDD,Active,False,False
+C-008,Yusof binti Taib,NRIC,181016-31-7749,Malaysian,1986-07-09,Founder,Sime Darby,100K-300K,High,SME,2023-11-01,2024-12-25,Complete,75,EDD,Active,False,False
+C-009,Deepak a/l Krishnan,NRIC,770309-59-4092,Malaysian,1956-10-06,HR Executive,SME Manufacturing,<30K,High,Retail,2019-07-27,2019-09-25,Complete,20,CDD,Dormant,False,False
+C-010,Nurul binti Rahman,NRIC,080810-54-9105,Malaysian,1993-08-30,Engineer,AMMB Holdings,60K-100K,Low,Retail,2021-06-10,2023-01-24,Expired,25,CDD,Active,False,False
+C-011,Yeoh Jun,NRIC,880222-30-6615,Malaysian,1960-10-03,Finance Analyst,Sunway Group,<30K,Medium,Retail,2019-12-02,2023-03-11,Complete,21,CDD,Active,False,False
+C-012,Zulkifli binti Idris,NRIC,980201-58-9224,Malaysian,1958-12-21,Sales Executive,Kuwait Finance House,30K-60K,Medium,Retail,2024-09-03,2025-02-28,Complete,28,EDD,Dormant,False,True
+C-013,Heng Hwa,NRIC,850522-13-2200,Malaysian,1973-09-23,Accountant,Property Development,<30K,Low,Retail,2025-03-16,2025-04-21,Complete,18,CDD,Active,False,False
+C-014,Kwek Neo,NRIC,670101-42-2143,Malaysian,1973-07-02,Senior Consultant,Healthcare Provider,300K-500K,Medium,Premium,2025-03-09,2025-05-19,Complete,39,CDD,Active,False,False
+C-015,Chong Feng,NRIC,520607-87-4088,Malaysian,1959-03-23,Office Manager,Government Department,100K-150K,Medium,Retail,2020-09-25,2021-05-25,Expired,16,EDD,Closed,False,False
+C-016,Low Lay,NRIC,250409-20-1771,Malaysian,1984-04-27,Business Owner,Food & Beverage,1M-5M,Low,SME,2021-06-30,2024-01-28,Complete,108,SDD,Active,False,False
+C-017,Siti binti  Said,NRIC,751127-68-5425,Malaysian,1952-06-23,Accountant,Property Development,60K-100K,Medium,Retail,2021-01-01,2022-06-28,Complete,27,CDD,Active,False,False
+C-018,Wee Lei,NRIC,950701-66-8821,Malaysian,1967-09-05,CFO,Sapura Energy,150K-300K,Low,Premium,2022-09-14,2024-07-24,Complete,58,CDD,Active,False,False
+C-019,Luqman binti Yusof,NRIC,741124-22-9324,Malaysian,1976-12-31,IT Support,PT Bank Negara Indonesia,<30K,Medium,Retail,2022-05-29,2024-10-25,Complete,25,EDD,Active,False,False
+C-020,Hassan binti Idris,NRIC,901011-11-3848,Malaysian,1977-11-06,Customer Service Rep,SME Manufacturing,30K-60K,Low,Retail,2020-08-26,2022-01-09,Complete,9,CDD,Active,False,False
+C-021,Tay Lian,NRIC,500225-54-3585,Malaysian,1965-10-12,Consultant,Manufacturing Sector,100K-150K,Medium,Retail,2019-07-25,2020-12-03,Complete,47,CDD,Active,False,True
+C-022,Aqil binti Hussein,NRIC,850806-95-7777,Malaysian,1990-05-18,Technician,Education Institution,30K-60K,Medium,Retail,2022-02-09,,Pending,22,CDD,Active,False,False
+C-023,Syafiq binti Samad,NRIC,640723-19-3505,Malaysian,1955-10-06,Marketing Executive,Dialog Group,60K-100K,High,Retail,2025-01-31,2025-02-15,Complete,42,EDD,Active,False,False
+C-024,Sita a/p Subramaniam,Passport,E7542890,Nepali,1998-04-15,Managing Director,Healthcare Provider,>10M,High,Corporate,2021-06-22,2023-01-01,Complete,272,EDD,Active,True,False
+C-025,Lai Xiu,NRIC,181022-03-1375,Malaysian,1988-06-14,Chief Engineer,Retail Chain,300K-500K,Medium,Premium,2021-01-14,2023-03-01,Complete,63,CDD,Active,True,False
+C-026,Rajeswari a/p Nair,NRIC,010608-83-1124,Malaysian,1953-08-12,Business Owner,Sunway Group,300K-500K,Low,SME,2019-03-25,2021-11-26,Complete,194,SDD,Active,False,False
+C-027,Hassan binti Rashid,NRIC,030310-13-9481,Malaysian,1952-04-21,Treasurer,Shinhan Bank,>10M,High,Corporate,2023-03-18,2025-03-19,Complete,421,EDD,Active,True,False
+C-028,Harith bin Hashim,NRIC,920603-64-5590,Malaysian,1951-02-19,Supervisor,Dialog Group,100K-150K,Medium,Retail,2020-03-08,2022-03-19,Complete,50,CDD,Active,False,False
+C-029,Heng Hwa,Passport,W9111742,Korean,1989-01-28,Analyst,Consulting Firm,60K-100K,High,Retail,2022-08-13,,Pending,33,CDD,Active,False,False
+C-030,Tan Xin,NRIC,810412-33-5576,Malaysian,1975-02-02,Lab Technician,Manufacturing Sector,60K-100K,Low,Retail,2025-03-26,2025-04-19,Complete,36,SDD,Active,False,False
+C-031,Dayang binti Hashim,NRIC,751208-39-9528,Malaysian,1983-02-09,Operations Executive,PT Bank Negara Indonesia,60K-100K,Low,Retail,2023-10-09,2023-09-08,Expired,22,SDD,Active,False,False
+C-032,Phua Ling,NRIC,050407-94-7933,Malaysian,1974-10-22,Writer,Standard Chartered Malaysia,60K-100K,Low,Retail,2020-02-16,,Pending,24,SDD,Active,False,True
+C-033,Luqman bin Saleh,NRIC,980804-01-9405,Malaysian,1975-07-06,Operations Executive,Alliance Bank,100K-150K,Low,Retail,2022-10-27,2022-12-18,Complete,12,SDD,Dormant,False,False
+C-034,Abdul bin Yusof,NRIC,020404-71-6818,Malaysian,2004-05-24,Chairman,Self-Employed,300K-500K,Low,SME,2024-11-10,2025-06-30,Complete,159,SDD,Dormant,False,False
+C-035,Chang Hong,NRIC,550308-22-9043,Malaysian,1956-09-25,Nurse,Petronas,100K-150K,Medium,Retail,2024-01-20,2025-05-15,Complete,50,CDD,Active,False,False
+C-036,Faris bin Hashim,NRIC,620704-69-3683,Malaysian,1963-05-15,Technician,Trading Company,30K-60K,Medium,Retail,2019-10-20,2023-04-01,Complete,23,CDD,Active,False,False
+C-037,Aiman binti Shafie,NRIC,880114-94-5280,Malaysian,2004-02-29,Technician,Maybank,<30K,Low,Retail,2021-07-26,2023-03-07,Expired,48,SDD,Active,False,False
+C-038,Dinesh a/l Choudhury,NRIC,051014-81-8056,Malaysian,1958-03-09,Partner,SP Setia,1M-5M,Medium,SME,2022-09-27,2023-01-12,Complete,176,EDD,Active,False,False
+C-039,Anand a/l Nair,NRIC,990728-65-0018,Malaysian,1998-09-05,HR Executive,Dialog Group,<30K,High,Retail,2021-02-07,2024-08-05,Complete,8,EDD,Active,False,False
+C-040,Allison Hill,Passport,M3037191,Singaporean,2004-08-16,Consultant,Sunway Group,30K-60K,Low,Retail,2022-06-26,2024-10-08,Complete,12,SDD,Closed,True,False
+C-041,Vijaya a/p Choudhury,NRIC,800808-58-9031,Malaysian,1962-12-23,IT Support,AMMB Holdings,30K-60K,Low,Retail,2019-10-13,2024-06-07,Complete,22,SDD,Active,True,False
+C-042,Abdul binti Jusoh,NRIC,850913-58-5272,Malaysian,1966-12-04,Founder,Shinhan Bank,1M-5M,Low,SME,2021-08-14,,Pending,171,SDD,Active,False,False
+C-043,Firdaus bin Ahmad,NRIC,100228-56-1633,Malaysian,1997-03-09,General Manager,Petronas,500K-1M,Medium,Premium,2020-08-13,2024-04-14,Complete,53,SDD,Active,False,False
+C-044,Lau Sim,Passport,K6312692,Saudi,1993-10-11,Supervisor,Kuwait Finance House,<30K,Medium,Retail,2019-10-08,2022-12-28,Complete,32,SDD,Active,False,False
+C-045,Wong Yong,NRIC,010626-07-4806,Malaysian,1982-02-28,Finance Director,Sapura Energy,1M-5M,Medium,Corporate,2021-09-27,2024-11-29,Complete,189,CDD,Active,False,False
+C-046,Chew Jian,NRIC,660809-85-0153,Malaysian,1991-09-28,Driver,Construction Sector,30K-60K,Medium,Retail,2019-10-30,2023-09-14,Complete,32,SDD,Active,False,False
+C-047,Khairul binti Ibrahim,NRIC,860523-37-0359,Malaysian,1985-07-05,Senior Director,Petronas,500K-1M,Low,Premium,2019-07-20,2022-05-02,Expired,49,CDD,Dormant,False,False
+C-048,Thia Leng,NRIC,581104-80-0645,Malaysian,1977-09-19,General Manager,CIMB Group,500K-1M,Low,Premium,2023-02-03,2023-05-06,Complete,73,CDD,Active,False,False
+C-049,Yeoh Siew,Passport,C5311242,Japanese,1976-06-24,Writer,Retail Chain,60K-100K,Low,Retail,2020-04-16,2020-09-17,Complete,48,SDD,Closed,False,False
+C-050,Noah Rhodes,NRIC,660904-58-6038,Malaysian,1973-07-09,Private Banker,WCT Holdings,500K-1M,High,Premium,2023-03-02,2023-10-27,Complete,91,EDD,Active,False,False
+C-051,Goh Eng,NRIC,520110-63-1902,Malaysian,1958-09-20,Customer Service Rep,Property Development,30K-60K,High,Retail,2023-05-11,2025-03-27,Complete,39,CDD,Active,False,False
+C-052,Shafiq binti Ibrahim,NRIC,670123-47-3559,Malaysian,1989-10-11,HR Executive,Sunway Group,60K-100K,Medium,Retail,2020-02-11,2022-03-04,Expired,27,CDD,Closed,False,False
+C-053,Angie Henderson,NRIC,901001-06-5464,Malaysian,1971-11-08,Engineer,Self-Employed,30K-60K,Low,Retail,2019-10-09,,Pending,19,SDD,Active,False,False
+C-054,Daniel Wagner,NRIC,040909-22-1801,Malaysian,1952-04-24,Engineer,Petronas,60K-100K,Low,Retail,2021-09-01,2021-10-03,Complete,31,SDD,Active,False,False
+C-055,Azman binti Osman,NRIC,890124-84-8543,Malaysian,1977-01-22,HR Executive,UOB Malaysia,<30K,Medium,Retail,2019-09-07,2021-12-07,Expired,50,CDD,Active,False,False
+C-056,Siti bin Yusof,NRIC,851211-48-9787,Malaysian,1997-08-07,Treasurer,Malayan Banking,>10M,High,Corporate,2023-10-29,2024-02-23,Complete,493,CDD,Active,True,False
+C-057,Melati bin Talib,NRIC,960211-54-5120,Malaysian,1972-11-13,Office Manager,AirAsia,100K-150K,Medium,Retail,2019-10-02,2020-09-15,Complete,28,CDD,Active,False,False
+C-058,Ng Leng,NRIC,300728-92-0842,Malaysian,1975-10-22,Chairman,Digi Telecommunications,500K-1M,High,SME,2020-02-29,2021-05-09,Complete,77,EDD,Active,False,False
+C-059,Harith binti Othman,NRIC,241020-86-9121,Malaysian,1952-05-10,Lab Technician,Bank of China Malaysia,60K-100K,Medium,Retail,2019-04-29,2022-10-15,Complete,16,SDD,Active,False,False
+C-060,Ridhwan bin Abdullah,NRIC,740715-43-2578,Malaysian,1983-03-14,Proprietor,Consulting Firm,500K-1M,High,SME,2025-05-13,2025-05-16,Complete,62,EDD,Active,False,False
+C-061,Toh Hwa,NRIC,820212-55-1816,Malaysian,1975-05-31,Private Banker,Affin Bank,500K-1M,Low,Premium,2022-06-17,2024-09-03,Complete,46,CDD,Active,False,False
+C-062,Danial binti Talib,NRIC,770305-48-8725,Malaysian,1970-08-24,Business Development Exec,PT Bank Negara Indonesia,60K-100K,Low,Retail,2019-10-23,2020-04-13,Complete,9,SDD,Active,False,False
+C-063,Ng Lan,NRIC,051015-88-5928,Malaysian,1957-11-27,General Manager,Food & Beverage,100K-300K,High,SME,2021-09-23,2023-12-22,Complete,129,EDD,Active,False,False
+C-064,Mahesh a/l Mukherjee,NRIC,990612-93-2419,Malaysian,1971-03-14,Head of Department,AirAsia,300K-500K,Low,Premium,2021-03-19,2022-01-26,Complete,42,CDD,Active,False,False
+C-065,Wan binti Samad,NRIC,890628-80-5179,Malaysian,1963-07-18,Regional CFO,Tenaga Nasional,5M-10M,Medium,Corporate,2023-12-17,2024-09-23,Complete,137,CDD,Active,False,False
+C-066,Siti binti Salleh,Passport,B9507186,Sri Lankan,1991-07-07,Finance Analyst,PT Bank Negara Indonesia,<30K,Low,Retail,2024-01-17,2023-11-23,Expired,35,CDD,Active,False,False
+C-067,Aisyah binti Shafie,NRIC,950815-67-8564,Malaysian,2004-09-16,Nurse,Gamuda Berhad,60K-100K,High,Retail,2022-03-04,2024-01-25,Complete,45,EDD,Active,False,False
+C-068,Danial binti Musa,NRIC,880311-10-9547,Malaysian,1962-09-09,CFO,Digi Telecommunications,500K-1M,Low,Premium,2023-05-25,2025-05-19,Complete,68,CDD,Active,True,False
+C-069,Shafiq bin Idris,NRIC,730506-27-5598,Malaysian,1993-08-17,Partner,Malaysia Airlines,150K-300K,Low,Premium,2020-09-26,2025-06-21,Complete,89,CDD,Active,False,False
+C-070,Aqil binti Yusof,NRIC,611225-79-2712,Malaysian,1989-04-07,Business Owner,Dialog Group,500K-1M,Medium,SME,2021-08-30,2023-05-17,Expired,164,CDD,Active,False,False
+C-071,Cristian Santos,Passport,D7171347,Dutch,1989-07-12,HR Executive,Government Department,60K-100K,High,Retail,2023-04-14,2024-06-15,Complete,43,CDD,Active,False,False
+C-072,Ng Moi,NRIC,570503-97-2626,Malaysian,1974-06-22,HR Executive,Pharmaceutical,30K-60K,Low,Retail,2023-11-27,2024-07-11,Complete,6,CDD,Dormant,True,False
+C-073,Aisyah binti Hamzah,NRIC,561221-42-2392,Malaysian,1962-05-06,Clerk,Maxis Communications,100K-150K,Low,Retail,2020-07-22,,Pending,10,SDD,Active,False,False
+C-074,Aminah binti  Said,NRIC,530414-81-7489,Malaysian,1955-08-21,Accountant,Logistics Firm,100K-150K,Low,Retail,2025-01-04,2025-05-15,Complete,23,SDD,Active,False,False
+C-075,Ismail binti Idris,NRIC,730217-69-8312,Malaysian,1995-07-17,Procurement Officer,Maybank,100K-150K,Medium,Retail,2024-04-09,2024-10-24,Complete,6,SDD,Active,False,False
+C-076,Nabil bin Bakar,NRIC,720911-82-2868,Malaysian,1991-09-07,Designer,Alliance Bank,30K-60K,Low,Retail,2020-07-06,2024-11-11,Complete,17,CDD,Active,False,True
+C-077,Azman binti Mat,Passport,P8942330,Filipino,1953-04-14,Journalist,UOB Malaysia,30K-60K,Low,Retail,2022-03-17,2022-06-22,Complete,12,CDD,Active,False,False
+C-078,Intan binti Talib,Passport,M9347057,Pakistani,1996-08-02,Proprietor,SME Manufacturing,100K-300K,Low,SME,2023-10-05,2025-06-12,Complete,125,CDD,Active,False,False
+C-079,Lai Yan,NRIC,780615-05-5776,Malaysian,1989-01-08,Technician,OCBC Bank,<30K,Low,Retail,2019-11-04,2024-05-24,Complete,48,SDD,Active,False,False
+C-080,Lakshmi a/p Pillai,NRIC,110613-72-0530,Malaysian,2004-04-14,Engineer,Construction Sector,100K-150K,Low,Retail,2023-02-28,2025-04-19,Complete,28,SDD,Active,False,False
+C-081,Muhammad bin Bakar,NRIC,850209-99-4264,Malaysian,1990-01-14,Administrative Officer,Citibank Malaysia,60K-100K,Medium,Retail,2024-07-04,2024-09-11,Complete,50,EDD,Active,False,False
+C-082,Yeo Leng,NRIC,680528-20-2852,Malaysian,1982-06-07,Business Development Exec,Malaysia Airlines,<30K,Low,Retail,2021-04-03,,Pending,28,SDD,Active,False,False
+C-083,Venkatesh a/l Nair,NRIC,951216-67-6730,Malaysian,1986-09-25,Analyst,Shinhan Bank,<30K,Low,Retail,2020-05-28,2020-10-26,Expired,27,SDD,Active,False,False
+C-084,Chong Hong,NRIC,010217-19-4982,Malaysian,1964-10-09,Nurse,Celcom,30K-60K,Medium,Retail,2022-11-18,2023-03-30,Expired,21,EDD,Active,False,False
+C-085,Aqil binti Taib,NRIC,871005-21-9914,Malaysian,1980-04-16,Analyst,Shinhan Bank,<30K,High,Retail,2019-04-27,2022-04-15,Complete,31,EDD,Active,False,False
+C-086,Padma a/p Sharma,NRIC,210710-58-1195,Malaysian,1955-05-18,Senior Consultant,Bumi Armada,300K-500K,Low,Premium,2024-06-06,2024-11-27,Complete,60,CDD,Active,False,False
+C-087,Connie Lawrence,NRIC,560608-59-2007,Malaysian,1973-12-30,General Manager,Sunway Group,150K-300K,Medium,Premium,2020-02-01,2025-05-21,Complete,51,CDD,Active,True,False
+C-088,Anitha a/p Rao,NRIC,810516-02-1475,Malaysian,1985-04-12,Head of Treasury,Malayan Banking,1M-5M,High,Corporate,2021-05-31,2021-09-07,Complete,434,EDD,Active,True,False
+C-089,Bunga bin Yusof,Passport,T7136730,Sri Lankan,1982-10-31,Director,MISC Berhad,150K-300K,Low,Premium,2025-05-24,2025-06-16,Complete,84,SDD,Active,True,False
+C-090,Arun a/l Menon,NRIC,100912-96-2363,Malaysian,1967-11-10,Lab Technician,Bank Islam,100K-150K,Low,Retail,2024-08-10,2024-08-29,Complete,35,SDD,Active,False,False
+C-091,Sanjay a/l Ghosh,NRIC,891227-38-9727,Malaysian,1980-03-06,Business Development Exec,Logistics Firm,100K-150K,Low,Retail,2025-04-24,2025-04-26,Complete,31,SDD,Active,False,False
+C-092,Sim Hui,NRIC,991019-29-0841,Malaysian,2002-05-08,Operations Executive,Hong Leong Bank,100K-150K,Medium,Retail,2020-08-28,,Pending,49,CDD,Active,True,False
+C-093,Melati bin Ali,NRIC,890828-94-1020,Malaysian,1962-05-22,Business Development Exec,Bursa Malaysia,60K-100K,Low,Retail,2024-05-13,2024-10-20,Complete,39,CDD,Active,False,False
+C-094,Savitri a/p Bose,NRIC,850508-38-4735,Malaysian,1968-08-06,Designer,IT Services,100K-150K,Low,Retail,2022-07-22,2024-02-02,Complete,39,SDD,Active,False,False
+C-095,Manoj a/l Raju,NRIC,110821-32-7849,Malaysian,1969-03-13,Administrative Officer,Trading Company,60K-100K,High,Retail,2025-04-21,2025-05-08,Complete,20,EDD,Active,False,False
+C-096,Ng Jun,NRIC,031125-17-0084,Malaysian,1999-05-17,Nurse,Dialog Group,100K-150K,Medium,Retail,2024-05-09,2025-05-31,Complete,46,SDD,Active,False,False
+C-097,Phua Ping,NRIC,290314-22-0595,Malaysian,1985-08-13,Consultant,Affin Bank,30K-60K,Medium,Retail,2022-03-31,,Pending,11,CDD,Active,False,True
+C-098,Zulkifli binti Rahim,NRIC,570606-93-7518,Malaysian,1973-01-30,Managing Director,RHB Bank,1M-5M,Low,Corporate,2022-10-12,,Pending,189,SDD,Active,True,False
+C-099,Azman binti Talib,NRIC,610316-41-4064,Malaysian,1950-08-12,Senior Director,WCT Holdings,150K-300K,Medium,Premium,2024-01-04,,Pending,93,SDD,Active,False,False
+C-100,Ng Keong,NRIC,930923-98-5095,Malaysian,1960-07-14,Pharmacist,Maxis Communications,60K-100K,Medium,Retail,2021-06-23,2022-03-23,Complete,43,CDD,Active,False,False
+C-101,Abigail Shaffer,NRIC,880217-57-8653,Malaysian,1982-06-16,Sales Executive,Shinhan Bank,<30K,Medium,Retail,2019-09-10,,Pending,39,SDD,Active,False,False
+C-102,Chang Keong,NRIC,820826-07-7429,Malaysian,1961-11-02,Business Development Exec,Dialog Group,100K-150K,Low,Retail,2025-04-28,2025-06-26,Complete,6,CDD,Active,False,False
+C-103,Low Jun,NRIC,530216-04-4703,Malaysian,1986-09-06,Nurse,Government Department,30K-60K,Medium,Retail,2023-09-18,2024-10-13,Complete,29,CDD,Dormant,False,False
+C-104,Kwek Wai,NRIC,840717-16-3648,Malaysian,1950-04-24,Journalist,Maybank,60K-100K,High,Retail,2024-03-11,2024-12-14,Complete,19,EDD,Active,False,False
+C-105,Mohd bin Hashim,NRIC,510407-08-1653,Malaysian,2003-04-15,Clerk,Bumi Armada,<30K,Low,Retail,2021-09-29,2023-12-31,Complete,8,SDD,Active,False,False
+C-106,Harith binti Rashid,NRIC,070505-84-8540,Malaysian,1969-10-31,Marketing Executive,Digi Telecommunications,60K-100K,High,Retail,2019-09-07,2021-08-24,Complete,36,EDD,Active,False,False
+C-107,Yeoh Lay,NRIC,590513-23-8813,Malaysian,1992-06-25,Customer Service Rep,Food & Beverage,30K-60K,Low,Retail,2022-05-16,,Pending,8,SDD,Active,False,False
+C-108,Chan Lei,NRIC,550828-47-1514,Malaysian,1998-01-20,Writer,Logistics Firm,30K-60K,Low,Retail,2019-07-31,2020-01-08,Complete,42,CDD,Active,False,False
+C-109,Amirul binti Abdullah,NRIC,970224-96-7846,Malaysian,1971-10-07,Surgeon,IT Services,150K-300K,High,Premium,2023-06-13,2023-06-30,Expired,79,EDD,Active,True,False
+C-110,Sarina binti Ibrahim,NRIC,240607-47-5126,Malaysian,1987-02-19,Clerk,Shinhan Bank,30K-60K,Low,Retail,2020-08-20,2023-09-27,Complete,31,CDD,Active,False,False
+C-111,Firdaus bin Taib,NRIC,660824-82-8037,Malaysian,1991-05-06,Nurse,Consulting Firm,60K-100K,Low,Retail,2020-11-24,2023-12-18,Complete,39,SDD,Dormant,False,False
+C-112,Lau Chin,NRIC,581108-08-2474,Malaysian,1950-10-27,CTO,Bank Islam,5M-10M,High,Corporate,2023-03-09,2024-12-21,Complete,347,EDD,Active,False,False
+C-113,Tan Mei,NRIC,680117-89-7054,Malaysian,1966-01-31,Head of Department,Sime Darby,500K-1M,Low,Premium,2020-09-01,2024-02-22,Complete,54,SDD,Active,False,False
+C-114,Gina Moore,NRIC,070522-10-0519,Malaysian,1958-05-22,General Manager,WCT Holdings,1M-5M,Low,SME,2025-03-13,2025-06-02,Complete,177,SDD,Active,False,False
+C-115,Badrul bin Ahmad,NRIC,221016-34-0762,Malaysian,1956-09-02,Proprietor,Pharmaceutical,100K-300K,High,SME,2021-01-04,2021-11-22,Expired,86,EDD,Active,False,False
+C-116,Amirul bin Rahman,NRIC,741118-42-6288,Malaysian,1962-07-22,Managing Director,Bank Islam,500K-1M,Medium,SME,2019-08-08,2022-03-15,Complete,151,EDD,Active,False,False
+C-117,Chan Lian,NRIC,130322-74-6227,Malaysian,1957-09-09,Country Head,Citibank Malaysia,5M-10M,Low,Corporate,2021-10-06,2022-03-23,Complete,424,SDD,Active,False,False
+C-118,Ahmad bin Saleh,NRIC,030303-23-7061,Malaysian,1990-04-08,Procurement Officer,PT Bank Negara Indonesia,100K-150K,Low,Retail,2020-02-28,2022-02-21,Complete,25,SDD,Active,False,True
+C-119,Luqman bin Samad,Passport,D9742683,British,1984-02-27,CEO,Genting Group,500K-1M,Low,SME,2022-05-18,2023-03-12,Complete,157,SDD,Active,False,False
+C-120,Ridhwan bin Ariffin,NRIC,560310-00-6483,Malaysian,1979-10-22,Analyst,Citibank Malaysia,100K-150K,Medium,Retail,2022-09-11,2025-02-08,Complete,43,EDD,Dormant,False,False
+C-121,Gabrielle Davis,NRIC,750610-94-8044,Malaysian,2001-08-31,Consultant,Sunway Group,60K-100K,Low,Retail,2023-03-21,2025-06-02,Complete,41,SDD,Active,False,False
+C-122,Sarina bin Ali,NRIC,261203-52-8180,Malaysian,1962-06-27,Pharmacist,Digi Telecommunications,30K-60K,High,Retail,2021-10-31,2024-03-15,Complete,43,EDD,Active,False,False
+C-123,Lim Moi,NRIC,841021-10-1791,Malaysian,1972-04-09,Architect,Bank of China Malaysia,60K-100K,Low,Retail,2020-11-12,2021-02-10,Complete,46,SDD,Active,False,False
+C-124,Ryan Munoz,NRIC,640924-66-9142,Malaysian,2002-01-30,Designer,Shinhan Bank,30K-60K,Medium,Retail,2023-12-31,2025-04-18,Complete,37,EDD,Active,False,False
+C-125,Melati binti Ismail,NRIC,040610-43-7460,Malaysian,1968-07-23,Business Development Exec,Alliance Bank,60K-100K,High,Retail,2024-05-04,2025-05-08,Complete,24,EDD,Active,False,False
+C-126,Shafiq binti Ibrahim,NRIC,970417-22-9042,Malaysian,1964-05-14,Retail Assistant,PT Bank Negara Indonesia,100K-150K,Medium,Retail,2024-03-07,2024-09-30,Complete,47,CDD,Active,False,False
+C-127,Chew Yong,NRIC,630409-96-1025,Malaysian,2001-10-18,Accountant,SME Manufacturing,30K-60K,Low,Retail,2023-02-07,2024-05-20,Complete,36,SDD,Active,False,False
+C-128,Ng Choo,NRIC,190327-86-4873,Malaysian,2002-12-12,Sales Executive,Construction Sector,30K-60K,Medium,Retail,2022-07-06,2024-03-22,Complete,14,CDD,Active,False,False
+C-129,Bunga binti Rahman,NRIC,910318-21-8022,Malaysian,1975-11-30,Engineer,RHB Bank,60K-100K,Low,Retail,2024-01-22,2025-01-23,Complete,17,CDD,Active,False,False
+C-130,Lau Qing,NRIC,140806-10-9263,Malaysian,1952-10-08,Founder,Maxis Communications,100K-300K,Low,SME,2022-01-30,2023-09-13,Complete,176,SDD,Active,False,False
+C-131,Fadhil binti Hussein,NRIC,140907-54-1677,Malaysian,1972-03-17,Driver,Retail Chain,<30K,Low,Retail,2024-01-17,2024-04-15,Complete,20,SDD,Closed,False,False
+C-132,Lai Ying,NRIC,630119-44-8720,Malaysian,1975-03-21,Lab Technician,Kuwait Finance House,30K-60K,Medium,Retail,2022-08-18,2023-01-14,Expired,37,CDD,Active,False,False
+C-133,Nurul binti Musa,Passport,C3226183,American,1963-02-14,Managing Director,Celcom,1M-5M,Medium,Corporate,2023-05-28,2025-01-08,Complete,292,CDD,Active,False,False
+C-134,Ramesh a/l Choudhury,NRIC,730816-41-9534,Malaysian,1950-03-23,Supervisor,Government Department,<30K,Medium,Retail,2024-02-21,2025-02-12,Complete,39,CDD,Active,False,False
+C-135,Rajeswari a/p Patel,NRIC,860319-62-5631,Malaysian,1954-05-06,Clerk,Sime Darby,100K-150K,High,Retail,2019-03-08,2020-12-14,Complete,32,EDD,Active,False,False
+C-136,Hassan binti Rahim,Passport,E2565985,Saudi,1982-05-03,Technician,Telekom Malaysia,60K-100K,Medium,Retail,2020-11-08,2024-05-12,Complete,19,CDD,Active,False,False
+C-137,Khairul bin Ismail,NRIC,930801-01-5629,Malaysian,1960-10-26,Supervisor,Sapura Energy,30K-60K,Low,Retail,2024-05-10,2024-11-22,Complete,11,SDD,Active,False,False
+C-138,Shafiq bin Idris,NRIC,501021-21-7210,Malaysian,1981-07-04,Writer,Bursa Malaysia,30K-60K,Medium,Retail,2023-08-14,2024-11-09,Complete,11,EDD,Active,False,True
+C-139,Ong Qing,NRIC,910208-70-9846,Malaysian,2003-10-31,Writer,HSBC Malaysia,60K-100K,Low,Retail,2019-04-20,,Pending,38,CDD,Active,False,False
+C-140,Hafiz bin Ariffin,NRIC,901003-67-0197,Malaysian,1982-05-25,Managing Director,Genting Group,300K-500K,High,Premium,2025-05-17,2025-06-20,Complete,29,EDD,Active,False,False
+C-141,Nurul bin Hashim,NRIC,950925-53-6939,Malaysian,1986-02-02,Sales Executive,OCBC Bank,30K-60K,Low,Retail,2022-02-10,2022-07-21,Complete,14,SDD,Active,False,False
+C-142,Loh Chen,NRIC,070108-11-7118,Malaysian,1960-05-28,HR Executive,Citibank Malaysia,<30K,Low,Retail,2022-06-20,2023-06-14,Complete,49,SDD,Active,False,True
+C-143,Hassan binti Hamzah,NRIC,081204-98-0480,Malaysian,1980-01-21,Consultant,Sapura Energy,60K-100K,Low,Retail,2024-11-15,2025-05-16,Complete,36,CDD,Active,False,False
+C-144,Putri bin Rahman,NRIC,861124-14-3742,Malaysian,1995-08-26,Teacher,CIMB Group,<30K,High,Retail,2021-09-28,2023-10-13,Complete,7,EDD,Active,False,False
+C-145,Ong Jing,NRIC,100527-09-9364,Malaysian,1983-06-13,Accountant,Bank Islam,<30K,High,Retail,2021-01-04,2023-11-26,Complete,9,CDD,Closed,False,False
+C-146,Santhi a/p Nair,NRIC,620519-38-3974,Malaysian,1991-08-15,Director,Standard Chartered Malaysia,1M-5M,Medium,SME,2021-03-11,2024-04-03,Complete,51,EDD,Active,False,False
+C-147,Tan Xiao,NRIC,971210-13-3361,Malaysian,1997-07-13,CTO,Dialog Group,5M-10M,Low,Corporate,2019-09-03,2020-06-20,Expired,218,CDD,Active,False,False
+C-148,Phua Yan,NRIC,581127-50-1226,Malaysian,2003-02-07,Chairman,Public Bank,1M-5M,Low,SME,2020-06-19,2021-12-05,Complete,150,CDD,Dormant,False,False
+C-149,Rahman binti Ismail,Passport,C2828260,Chinese,1959-06-25,Senior Consultant,Bumi Armada,300K-500K,Medium,Premium,2022-07-10,2024-07-12,Complete,59,SDD,Active,False,False
+C-150,Raja binti Rashid,NRIC,100303-91-4066,Malaysian,1981-11-30,IT Support,Bank Islam,<30K,Medium,Retail,2022-05-09,2023-04-30,Complete,33,CDD,Active,False,False
+C-151,Zulkifli bin Ibrahim,NRIC,070307-51-6098,Malaysian,1957-07-16,Finance Analyst,Standard Chartered Malaysia,60K-100K,Medium,Retail,2019-11-04,2020-07-25,Complete,13,CDD,Active,True,False
+C-152,Suresh a/l Das,NRIC,131213-63-0483,Malaysian,1984-05-03,Architect,Sapura Energy,30K-60K,Medium,Retail,2022-12-20,2023-06-29,Complete,14,CDD,Active,False,False
+C-153,Firdaus binti Daud,Passport,M2023059,Thai,1975-02-06,IT Support,Genting Group,100K-150K,Medium,Retail,2021-03-27,2024-03-07,Complete,39,CDD,Closed,False,False
+C-154,Sita a/p Malhotra,NRIC,860911-49-4430,Malaysian,1966-02-18,Business Owner,Celcom,300K-500K,High,SME,2019-05-01,,Pending,170,EDD,Active,False,False
+C-155,Monica Herrera,NRIC,670927-94-0916,Malaysian,1969-09-07,Finance Analyst,Food & Beverage,100K-150K,High,Retail,2022-12-24,2023-02-06,Expired,49,EDD,Active,True,False
+C-156,Chew Choo,NRIC,260818-39-2876,Malaysian,1993-12-31,Clerk,Telekom Malaysia,<30K,Medium,Retail,2021-08-10,2021-09-19,Complete,44,CDD,Active,False,False
+C-157,Tan Li,NRIC,040228-67-5978,Malaysian,1956-07-04,Office Manager,IT Services,100K-150K,Low,Retail,2020-02-18,2021-12-09,Complete,32,SDD,Active,False,False
+C-158,Koh Boon,NRIC,250608-85-9649,Malaysian,1965-09-24,General Manager,Digi Telecommunications,500K-1M,High,SME,2020-06-05,2020-06-08,Complete,150,CDD,Dormant,False,False
+C-159,Ong Hui,Passport,R4706007,Saudi,2000-09-26,Managing Director,Affin Bank,300K-500K,Medium,SME,2022-09-18,2023-05-19,Complete,72,CDD,Active,False,False
+C-160,Tan Yan,NRIC,540609-13-0020,Malaysian,1954-04-27,General Manager,Bumi Armada,1M-5M,Medium,SME,2020-11-12,,Pending,189,CDD,Active,False,False
+C-161,Ravi a/l Das,NRIC,090111-33-1715,Malaysian,1956-08-28,Retail Assistant,Hong Leong Bank,100K-150K,Medium,Retail,2020-10-21,2023-11-15,Complete,26,SDD,Closed,False,True
+C-162,Bunga bin Salleh,NRIC,050104-42-3367,Malaysian,1967-01-17,Marketing Executive,Manufacturing Sector,60K-100K,Medium,Retail,2022-02-27,2022-09-11,Complete,36,CDD,Active,False,False
+C-163,Taufik binti Salleh,NRIC,510406-81-4781,Malaysian,1957-05-08,Operations Executive,Food & Beverage,<30K,Low,Retail,2022-06-17,,Pending,21,SDD,Dormant,False,False
+C-164,Putri binti Rahman,NRIC,790508-34-9244,Malaysian,1955-07-13,Engineer,Education Institution,<30K,High,Retail,2019-12-18,2024-06-29,Complete,42,EDD,Closed,False,False
+C-165,Fadhil binti Idris,Passport,M4953417,Japanese,1976-10-23,Sales Executive,MISC Berhad,<30K,Low,Retail,2024-08-18,2025-05-09,Complete,44,CDD,Active,False,False
+C-166,Yusof bin Hashim,NRIC,551114-25-2422,Malaysian,2003-05-21,Technician,Celcom,<30K,High,Retail,2019-12-23,2022-03-15,Complete,38,EDD,Dormant,False,False
+C-167,Devi a/p Kapoor,NRIC,870204-72-1654,Malaysian,1975-09-01,Supervisor,Kuwait Finance House,60K-100K,Medium,Retail,2023-08-11,2025-06-11,Complete,7,CDD,Active,False,False
+C-168,Tay Li,Passport,H4985919,Indonesian,1992-08-19,Technician,Pharmaceutical,60K-100K,Low,Retail,2019-03-24,2022-08-16,Complete,49,SDD,Active,False,False
+C-169,Dayang binti  Said,NRIC,761021-11-3079,Malaysian,1989-08-18,Partner,Trading Company,300K-500K,High,Premium,2024-06-07,,Pending,85,CDD,Active,False,False
+C-170,Thia Xiu,Passport,R1485669,British,1967-04-18,Founder,Logistics Firm,100K-300K,Low,SME,2021-10-18,2022-01-29,Complete,120,CDD,Active,False,False
+C-171,Wan bin Abdullah,NRIC,780328-60-9615,Malaysian,1999-06-19,Office Manager,SP Setia,30K-60K,Low,Retail,2021-11-25,2022-05-29,Complete,15,SDD,Active,False,False
+C-172,Shafiq bin Othman,NRIC,760901-99-0145,Malaysian,1992-07-14,CEO,UOB Malaysia,300K-500K,Medium,SME,2019-02-04,2022-07-09,Complete,120,EDD,Active,False,False
+C-173,Yusof binti Jusoh,NRIC,890719-13-0120,Malaysian,1995-11-22,Architect,Logistics Firm,60K-100K,Low,Retail,2025-04-18,2025-05-24,Complete,9,SDD,Active,False,False
+C-174,Faris binti Salleh,NRIC,090405-66-3937,Malaysian,1955-02-04,Consultant,Food & Beverage,100K-150K,High,Retail,2022-08-02,2022-09-23,Complete,21,EDD,Closed,False,False
+C-175,Phua Xiao,NRIC,900822-45-8311,Malaysian,1976-12-06,Group Treasurer,Hong Leong Bank,>10M,Low,Corporate,2025-04-05,2025-04-17,Complete,471,SDD,Active,False,False
+C-176,Shafiq binti Ismail,NRIC,690726-42-6089,Malaysian,1973-05-18,Chairman,Maxis Communications,1M-5M,Medium,SME,2020-04-27,2025-03-06,Complete,68,CDD,Active,False,False
+C-177,Badrul binti Saleh,NRIC,040307-43-6704,Malaysian,2001-01-31,HR Executive,AirAsia,60K-100K,Low,Retail,2021-01-08,,Pending,16,SDD,Active,False,False
+C-178,Hassan bin Osman,NRIC,980205-78-7105,Malaysian,1988-07-10,IT Support,Sapura Energy,100K-150K,Low,Retail,2023-04-20,2024-10-17,Complete,5,SDD,Active,False,False
+C-179,Tan Keong,NRIC,940610-16-1682,Malaysian,1984-05-30,Co-Founder,Standard Chartered Malaysia,500K-1M,Medium,SME,2020-11-15,2021-02-16,Complete,183,CDD,Active,True,False
+C-180,Sanjay a/l Bose,NRIC,750108-28-2149,Malaysian,1968-12-12,Writer,Maybank,30K-60K,Low,Retail,2020-05-19,2024-01-11,Complete,45,CDD,Active,False,False
+C-181,Taufik bin Ibrahim,NRIC,940214-56-6230,Malaysian,1961-02-01,Procurement Officer,YTL Corporation,100K-150K,Low,Retail,2020-09-19,2024-07-24,Complete,47,CDD,Active,False,False
+C-182,Mok Feng,Passport,P2975258,Vietnamese,1960-03-24,Consultant,Sime Darby,100K-150K,Low,Retail,2021-03-24,2022-09-13,Complete,27,CDD,Closed,False,False
+C-183,Yusof binti Ali,Passport,H4934345,Singaporean,1951-02-22,VP,Axiata,500K-1M,Low,Premium,2024-07-16,2024-08-31,Complete,32,CDD,Active,False,False
+C-184,Faris binti Jusoh,NRIC,270128-37-5901,Malaysian,1978-01-20,Group CFO,Healthcare Provider,1M-5M,Medium,Corporate,2020-01-25,,Pending,170,EDD,Active,False,False
+C-185,Aqil binti Musa,Passport,B7251562,Bangladeshi,1966-05-29,Head of Department,MISC Berhad,300K-500K,Low,Premium,2024-02-13,2024-08-28,Complete,73,CDD,Active,False,False
+C-186,Hassan bin Ibrahim,NRIC,861115-23-6221,Malaysian,1982-03-04,Surgeon,Maybank,500K-1M,Medium,Premium,2020-06-19,2023-03-15,Complete,25,CDD,Active,False,False
+C-187,Taufik bin Rahim,NRIC,941004-55-4072,Malaysian,1993-03-27,Office Manager,Bank of China Malaysia,100K-150K,Medium,Retail,2020-08-31,,Pending,8,CDD,Closed,False,True
+C-188,Sim Sim,Passport,B9248484,Bangladeshi,1971-08-12,Retail Assistant,IOI Group,<30K,High,Retail,2024-09-07,2025-03-19,Complete,34,EDD,Active,False,False
+C-189,Dayang binti Talib,NRIC,910104-51-6755,Malaysian,1953-03-20,Procurement Officer,PT Bank Negara Indonesia,<30K,High,Retail,2020-01-08,,Pending,37,CDD,Active,False,False
+C-190,Putri binti Hussein,NRIC,790618-98-9829,Malaysian,1992-06-12,Designer,Bank of China Malaysia,60K-100K,High,Retail,2024-01-28,2024-09-11,Complete,45,EDD,Active,False,False
+C-191,Wee Jun,NRIC,951224-52-1752,Malaysian,1972-10-24,Corporate Director,AMMB Holdings,1M-5M,Low,Corporate,2020-05-09,2022-07-22,Expired,197,SDD,Active,False,False
+C-192,Dayang bin Jusoh,NRIC,040801-67-0795,Malaysian,1999-08-20,CTO,Logistics Firm,500K-1M,High,Premium,2024-06-01,2023-09-28,Expired,36,EDD,Active,False,False
+C-193,Wee Siew,NRIC,291225-31-4482,Malaysian,1985-09-11,Retail Assistant,Maxis Communications,100K-150K,Medium,Retail,2020-06-30,2023-11-15,Complete,24,EDD,Active,False,False
+C-194,Ibrahim bin Hassan,NRIC,721105-90-2913,Malaysian,1995-03-17,Co-Founder,Manufacturing Sector,500K-1M,Low,SME,2020-04-17,,Pending,156,SDD,Active,False,False
+C-195,Tan Lay,NRIC,590122-07-3275,Malaysian,1973-12-14,Senior Consultant,Maxis Communications,500K-1M,Medium,Premium,2021-10-23,2022-02-27,Complete,89,CDD,Active,True,False
+C-196,Shafiq bin Taib,NRIC,940523-85-0769,Malaysian,1984-03-26,IT Support,Dialog Group,60K-100K,Medium,Retail,2025-03-11,2025-06-14,Complete,33,CDD,Active,True,False
+C-197,Chew Gek,NRIC,991207-37-7353,Malaysian,1965-12-01,Managing Director,RHB Bank,300K-500K,High,SME,2024-10-05,2024-10-25,Complete,83,EDD,Active,False,False
+C-198,Abdul binti Ahmad,NRIC,531120-84-4934,Malaysian,1994-01-04,Consultant,Shinhan Bank,60K-100K,Medium,Retail,2019-10-26,,Pending,16,CDD,Active,False,False
+C-199,Aisyah binti Hamzah,NRIC,710612-37-3579,Malaysian,1997-08-05,Operations Executive,PT Bank Negara Indonesia,<30K,Medium,Retail,2020-04-14,2022-10-13,Complete,44,CDD,Active,False,False
+C-200,Devi a/p Iyer,NRIC,000927-98-6143,Malaysian,1996-02-21,Consultant,Bank Islam,100K-150K,Low,Retail,2024-06-16,2025-05-15,Complete,11,SDD,Active,False,False

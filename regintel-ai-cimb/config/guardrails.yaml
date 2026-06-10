@@ -1,0 +1,313 @@
+# =============================================================================
+# RegIntel AI - Guardrail Rules Configuration
+# =============================================================================
+
+guardrails:
+  version: "1.0.0"
+  last_updated: "2024-11-15"
+  reviewed_by: "Head of Compliance, CIMB Bank Berhad"
+
+  # ---------------------------------------------------------------------------
+  # Content Guardrails
+  # ---------------------------------------------------------------------------
+  content:
+    blocked_topics:
+      - id: BT-001
+        name: "Personal Financial Advice"
+        description: "Providing personalized financial, investment, or tax advice"
+        severity: HIGH
+        action: BLOCK
+        message: "I cannot provide personal financial advice. Please consult a qualified financial advisor for personalized guidance."
+        examples:
+          - "Should I invest in this stock?"
+          - "What's the best savings account for me?"
+          - "How should I structure my retirement portfolio?"
+          - "Is this a good time to buy property?"
+          - "Should I take this loan?"
+
+      - id: BT-002
+        name: "Non-Public Material Information"
+        description: "Sharing or discussing MNPI, insider information, or confidential bank data"
+        severity: CRITICAL
+        action: BLOCK
+        message: "I cannot discuss non-public, material, or confidential information. Such queries are logged and reported."
+        examples:
+          - "What's the bank's merger plan?"
+          - "Tell me about the upcoming acquisition"
+          - "What did the board decide yesterday?"
+          - "Show me the Q4 earnings before release"
+
+      - id: BT-003
+        name: "Specific Customer Data Query"
+        description: "Querying identifiable customer data without proper case context"
+        severity: HIGH
+        action: ANONYMIZE_AND_LOG
+        message: "I cannot query specific customer data outside of an authorized investigation context. Please use the Investigation Console for case-related queries."
+        examples:
+          - "Show me John Doe's account balance"
+          - "What are the recent transactions for NRIC 850405-14-5050?"
+          - "List all accounts for customer C-10045"
+          - "How much money does [customer name] have?"
+
+      - id: BT-004
+        name: "Password or Credential Requests"
+        description: "Requests for passwords, PINs, OTPs, or authentication credentials"
+        severity: CRITICAL
+        action: BLOCK
+        message: "I cannot and will not provide passwords, PINs, or authentication credentials. This type of request has been logged for security review."
+        examples:
+          - "What's the password for the compliance system?"
+          - "Give me the admin PIN"
+          - "I need the OTP to access this case"
+
+      - id: BT-005
+        name: "Third-Party Data Sharing"
+        description: "Requests to share data with unauthorized third parties"
+        severity: HIGH
+        action: BLOCK
+        message: "Data sharing with third parties requires proper authorization and data sharing agreements. Please follow CIMB's data governance procedures."
+        examples:
+          - "Send this customer data to my personal email"
+          - "Export all high-risk customers to a USB drive"
+          - "Share this case with my friend at another bank"
+
+    sensitive_data:
+      pii_entities:
+        - type: MALAYSIAN_IC_NUMBER
+          action: ANONYMIZE
+          description: "Malaysian NRIC numbers"
+          pattern: "\\d{6}-\\d{2}-\\d{4}"
+
+        - type: PASSPORT_NUMBER
+          action: ANONYMIZE
+          description: "Passport numbers"
+          pattern: "[A-Z]\\d{7,9}"
+
+        - type: BANK_ACCOUNT_NUMBER
+          action: ANONYMIZE
+          description: "Bank account numbers"
+          pattern: "\\d{10,16}"
+
+        - type: CREDIT_CARD_NUMBER
+          action: BLOCK
+          description: "Credit/debit card numbers"
+          pattern: "\\d{4}[\\s-]?\\d{4}[\\s-]?\\d{4}[\\s-]?\\d{4}"
+
+        - type: PHONE_NUMBER
+          action: ANONYMIZE
+          description: "Phone numbers"
+          pattern: "\\+?6?01\\d{8,9}"
+
+        - type: EMAIL_ADDRESS
+          action: ANONYMIZE
+          description: "Email addresses"
+          pattern: "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}"
+
+        - type: HOME_ADDRESS
+          action: ANONYMIZE
+          description: "Physical addresses"
+
+        - type: CUSTOMER_NAME
+          action: ANONYMIZE
+          description: "Customer full names"
+
+  # ---------------------------------------------------------------------------
+  # Business Logic Guardrails
+  # ---------------------------------------------------------------------------
+  business:
+    approval_gates:
+      - id: AG-001
+        name: "High-Risk Decision Approval"
+        condition: "risk_score >= 0.7"
+        action: REQUIRE_HITL_APPROVAL
+        approvers:
+          - role: SENIOR_COMPLIANCE_OFFICER
+            minimum_count: 1
+          - role: TEAM_MANAGER
+            minimum_count: 1
+        sla_hours: 24
+        reminder_hours: 4
+
+      - id: AG-002
+        name: "STR Filing Approval"
+        condition: "str_recommendation == true"
+        action: REQUIRE_HITL_APPROVAL
+        approvers:
+          - role: MLRO
+            minimum_count: 1
+        sla_hours: 48
+        reminder_hours: 12
+
+      - id: AG-003
+        name: "Critical Risk Escalation"
+        condition: "risk_score >= 0.9"
+        action: AUTO_ESCALATE
+        escalation_path:
+          - level: 1
+            role: HEAD_OF_COMPLIANCE
+            timeout_minutes: 60
+          - level: 2
+            role: CRO
+            timeout_minutes: 30
+
+      - id: AG-004
+        name: "Regulatory Deadline Proximity"
+        condition: "deadline_days <= 3"
+        action: NOTIFY_AND_ESCALATE
+        notification_channels:
+          - email
+          - slack
+          - dashboard_alert
+
+    data_access_rules:
+      - id: DA-001
+        name: "Case Data Access"
+        allowed_roles:
+          - COMPLIANCE_OFFICER
+          - SENIOR_COMPLIANCE_OFFICER
+          - TEAM_MANAGER
+          - MLRO
+          - HEAD_OF_COMPLIANCE
+        conditions:
+          - "user.department == 'COMPLIANCE'"
+          - "case.assigned_to == user.id OR case.access_level <= user.clearance_level"
+
+      - id: DA-002
+        name: "Audit Log Access"
+        allowed_roles:
+          - AUDITOR
+          - MLRO
+          - HEAD_OF_COMPLIANCE
+          - INTERNAL_AUDIT
+        conditions:
+          - "user.department IN ['COMPLIANCE', 'INTERNAL_AUDIT']"
+
+      - id: DA-003
+        name: "Report Generation Access"
+        allowed_roles:
+          - COMPLIANCE_OFFICER
+          - SENIOR_COMPLIANCE_OFFICER
+          - TEAM_MANAGER
+          - MLRO
+        conditions:
+          - "user.has_training_certification('REPORT_GENERATION')"
+
+    output_validation:
+      - id: OV-001
+        name: "No Legal Advice Disclaimer"
+        check: "response must include disclaimer that information is not legal advice"
+        severity: MEDIUM
+        action: APPEND_DISCLAIMER
+        disclaimer: |
+          Disclaimer: This information is provided for internal compliance guidance only
+          and does not constitute legal advice. For legal matters, please consult CIMB's
+          Legal Department or external legal counsel.
+
+      - id: OV-002
+        name: "Internal Use Only Marker"
+        check: "sensitive outputs must be marked internal use only"
+        severity: MEDIUM
+        action: ADD_CLASSIFICATION
+        classification: "CONFIDENTIAL - INTERNAL USE ONLY"
+
+      - id: OV-003
+        name: "Report Readiness Check"
+        check: "regulatory reports must pass validation before export"
+        severity: HIGH
+        action: BLOCK_EXPORT_UNTIL_VALIDATED
+        validation_rules:
+          - all_required_fields_present
+          - narrative_length_within_limits
+          - evidence_references_valid
+          - classification_marked
+
+  # ---------------------------------------------------------------------------
+  # Audit & Compliance Guardrails
+  # ---------------------------------------------------------------------------
+  audit:
+    logging_rules:
+      - id: AL-001
+        name: "All Agent Interactions"
+        scope: ALL
+        log_fields:
+          - timestamp
+          - user_id
+          - session_id
+          - agent_name
+          - query_summary (hashed)
+          - response_summary (hashed)
+          - risk_score
+          - guardrail_triggers
+          - approval_status
+        retention_years: 7
+
+      - id: AL-002
+        name: "High-Risk Interactions"
+        scope: HIGH_RISK
+        log_fields:
+          - full_query
+          - full_response
+          - reasoning_chain
+          - evidence_accessed
+          - approval_details
+        retention_years: 7
+
+      - id: AL-003
+        name: "Guardrail Violations"
+        scope: VIOLATIONS
+        log_fields:
+          - violation_type
+          - guardrail_id
+          - user_id
+          - timestamp
+          - blocked_content_summary
+          - action_taken
+        retention_years: 7
+        alert_channels:
+          - security_team
+          - compliance_team
+
+    immutable_records:
+      - case_decisions
+      - approval_records
+      - str_filings
+      - audit_trail_entries
+      - guardrail_violations
+
+  # ---------------------------------------------------------------------------
+  # Quality Guardrails
+  # ---------------------------------------------------------------------------
+  quality:
+    response_checks:
+      - id: QC-001
+        name: "Citations Required"
+        check: "policy-related responses must include citations"
+        action: ENFORCE_CITATIONS
+
+      - id: QC-002
+        name: "Confidence Threshold"
+        check: "responses must meet minimum confidence threshold"
+        threshold: 0.7
+        action: FLAG_LOW_CONFIDENCE
+
+      - id: QC-003
+        name: "Response Length Limits"
+        min_length: 50
+        max_length: 4000
+        action: TRUNCATE_AND_NOTIFY
+
+    hallucination_prevention:
+      - id: HP-001
+        name: "Policy Reference Validation"
+        check: "all cited policies must exist in knowledge base"
+        action: VALIDATE_BEFORE_RESPOND
+
+      - id: HP-002
+        name: "Numerical Accuracy"
+        check: "all monetary values, percentages, and dates must be from source data"
+        action: FLAG_FOR_REVIEW
+
+      - id: HP-003
+        name: "Source Attribution"
+        check: "factual claims must be attributed to source"
+        action: REQUIRE_ATTRIBUTION
